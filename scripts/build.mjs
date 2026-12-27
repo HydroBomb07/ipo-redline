@@ -3,6 +3,8 @@ import path from 'node:path';
 import { ROOT, VERIFIED, loadReports, reportHash } from './lib.mjs';
 
 const OUT = path.join(ROOT, 'dist');
+const SITE = 'https://hydrobomb07.github.io/ipo-redline/';
+const REPO = 'https://github.com/HydroBomb07/ipo-redline';
 const reports = loadReports();
 const verified = fs.existsSync(VERIFIED) ? JSON.parse(fs.readFileSync(VERIFIED, 'utf8')) : {};
 for (const r of reports) if (verified[r.slug]?.reportHash !== reportHash(r))
@@ -25,6 +27,9 @@ const page = ({ title, description, body, depth = '' }) => `<!doctype html>
 <meta name="description" content="${esc(description)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
+<meta property="og:image" content="${SITE}share-card.png">
+<meta property="og:image:alt" content="Four risks that climbed between the draft and final prospectus">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#dfe7f5">
 <link rel="icon" href="${depth}icon.svg" type="image/svg+xml">
 <link rel="preload" href="${depth}fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,6 +45,7 @@ ${body}
 <p><strong>This is not investment advice.</strong> IPO Redline shows what changed between two public documents. It does not tell you to apply or to avoid. We are not registered with SEBI and have no link to these companies.</p>
 <p>We pick the changes we think matter most, so this is not a full list. Read the final prospectus before you decide.</p>
 <p>Found a mistake? Write to <a href="mailto:whatthefreakiness@gmail.com">whatthefreakiness@gmail.com</a> and we will check it against the page.</p>
+<p><a href="${REPO}">See the code and the full list of risks that moved</a></p>
 </footer>
 </body>
 </html>`;

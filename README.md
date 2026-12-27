@@ -2,11 +2,13 @@
 
 Indian companies file a draft IPO prospectus (DRHP), then a final one (RHP) just before bidding opens. IPO Redline shows what changed, with both pages quoted side by side.
 
+**See it live:** https://hydrobomb07.github.io/ipo-redline/
+
 It is for ordinary investors who will not read two 500-page documents. It is not investment advice.
 
 **Main finding:** a prospectus must list its risks with the most important first. In all seven IPOs we compared, at least one of the final's top 10 risks was new to the list or had climbed 10 places or more since the draft. [See every row and page number](data/risk-ranking.md).
 
-## See the site
+## Run the site yourself
 
 Needs Node 20 or later. There are no packages to install.
 
