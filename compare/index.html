@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare two prospectuses: IPO Redline</title>
+<meta name="description" content="Choose a draft and a final IPO prospectus. See which risks the company moved up its list. The files stay on your device.">
+<meta property="og:title" content="Compare two prospectuses: IPO Redline">
+<meta property="og:description" content="Choose a draft and a final IPO prospectus. See which risks the company moved up its list. The files stay on your device.">
+<meta property="og:image" content="https://hydrobomb07.github.io/ipo-redline/share-card.png">
+<meta property="og:image:alt" content="Three risks that climbed between the draft and final prospectus. Asked what changed, Irys pointed out 4 of 21 moves. Asked about the order, it found all 21.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#dfe7f5">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<script type="module" src="compare.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../">IPO <span>Redline</span></a><nav><a href="../compare/">Compare your own</a><a href="../#method">How we check</a></nav></header>
+<main id="main">
+<section class="intro">
+<h1>Compare any draft and final prospectus</h1>
+<p class="lede">Choose the two PDFs. You will see which risks are new, or moved up, in the final’s top 10.</p>
+<p>The files stay on your device. The page reads them here, and nothing is uploaded.</p>
+</section>
+<form id="form">
+<label for="draft">Draft prospectus (DRHP)<input id="draft" type="file" accept="application/pdf,.pdf"></label>
+<label for="final">Final prospectus (RHP)<input id="final" type="file" accept="application/pdf,.pdf"></label>
+<button type="submit" disabled>Compare the risks</button>
+<p id="status" role="status"></p>
+</form>
+<noscript><p class="warn">This page needs JavaScript to read your PDFs. The <a href="../">four reports</a> work without it.</p></noscript>
+<section class="examples" id="examples"><h2>No PDFs to hand? Open one we have done</h2>
+<p><button type="button" data-example="oswal">Oswal Cables</button> <button type="button" data-example="shriram">Shriram Food Industry</button> <button type="button" data-example="transline">Transline Technologies</button> <button type="button" data-example="krishna">Krishna Buildspace</button> <button type="button" data-example="supreet">Supreet Chemicals</button> <button type="button" data-example="polo">Hotel Polo Towers</button> <button type="button" data-example="appl">APPL Containers</button></p></section>
+<section class="ranking" id="result" hidden></section>
+<section class="next" id="next" hidden><h2>Want to know what the changes mean?</h2>
+<p>Give both risk chapters to an AI tool such as <a href="https://www.irys.ai/">Irys</a> and ask about the order. If you only ask what is important, it may not mention that a risk moved.</p>
+<p class="files"></p>
+<blockquote id="question">Companies must list risks with the most important first. For each of the final’s risks numbered 1 to 10, give its number in the draft, or say it is not on the draft’s list. Then explain what changed in the ones that are new or were at least 10 places lower.</blockquote>
+<p><button type="button" id="copy">Copy the question</button></p></section>
+</main>
+<footer>
+<p><strong>This is not investment advice.</strong> IPO Redline shows what changed between two public documents. It does not tell you to apply or to avoid. We are not registered with SEBI and have no link to these companies.</p>
+<p>We pick the changes we think matter most, so this is not a full list. Read the final prospectus before you decide.</p>
+<p>Found a mistake? Write to <a href="mailto:whatthefreakiness@gmail.com">whatthefreakiness@gmail.com</a> and we will check it against the page.</p>
+<p><a href="https://github.com/HydroBomb07/ipo-redline">See the code and the full list of risks that moved</a></p>
+</footer>
+</body>
+</html>
