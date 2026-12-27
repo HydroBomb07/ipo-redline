@@ -1,0 +1,189 @@
+{
+  "slug": "hotel-polo-towers",
+  "order": 4,
+  "company": "Hotel Polo Towers",
+  "business": "Runs hotels, resorts and cafés, mostly in Northeast India",
+  "status": "Bidding closed on 21 December 2026",
+  "draft": {
+    "file": "polo-drhp",
+    "date": "27 September 2025",
+    "url": "https://www.bseindia.com/corporates/download/382827/IPO%20Prior/HPTLDRHP_20250928184848.pdf"
+  },
+  "final": {
+    "file": "polo-rhp",
+    "date": "11 December 2026",
+    "url": "https://www.bseindia.com/corporates/download/382827/IPO%20Open/RHPSigned_20261215193955.pdf"
+  },
+  "facts": [
+    [
+      "draft",
+      1,
+      "September 27, 2025"
+    ],
+    [
+      "final",
+      1,
+      "December 11, 2026"
+    ],
+    [
+      "final",
+      3,
+      "MONDAY, DECEMBER 21, 2026"
+    ]
+  ],
+  "changes": [
+    {
+      "id": "sebi-penalty",
+      "line": [
+        "Its second-biggest risk is now ",
+        {
+          "ins": "a 2019 SEBI penalty over trades that created artificial volume"
+        }
+      ],
+      "explain": "SEBI fined the company ₹5 lakh in June 2019 over 34 stock option trades made in March 2015. We found no mention of this order in the draft, which was filed six years after it.",
+      "explainCheck": [
+        [
+          "final",
+          26,
+          "had executed 34 reversal trades in 13 stock option contracts on BSE between March 16, 2015 and March 31, 2015, which created artificial trading volumes"
+        ],
+        [
+          "final",
+          26,
+          "imposed a penalty of ₹0.50 million on our Company"
+        ]
+      ],
+      "company": "The company says it paid the penalty on 17 October 2019, after the deadline and a reminder, and later paid the interest.",
+      "companyCheck": [
+        [
+          "final",
+          26,
+          "Our Company did not make the payment within the stipulated period"
+        ],
+        [
+          "final",
+          26,
+          "paid the penalty amount of ₹0.50 million on October 17, 2019"
+        ]
+      ],
+      "draft": {
+        "absent": [
+          "reversal trade",
+          "June 26, 2019",
+          "adjudication order",
+          "Section 15HA"
+        ],
+        "note": "We searched the draft for the order, its date and the trades, and found nothing."
+      },
+      "final": {
+        "page": 26,
+        "quote": [
+          "The Securities and Exchange Board of India has, in the past, passed an adjudication order against our Company imposing a monetary penalty for violation of the SEBI (Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market) Regulations, 2003."
+        ]
+      }
+    },
+    {
+      "id": "agency-notices",
+      "line": [
+        "Notices from three investigating agencies moved ",
+        {
+          "del": "from page 463"
+        },
+        {
+          "ins": "to risk number 1, on page 24"
+        }
+      ],
+      "explain": "The agencies asked about the 2011 sale of a hotel company to the Rose Valley group, which was under investigation. The draft described this in its litigation chapter but did not list it among its risks.",
+      "company": "The company says no allegations or charges have been brought against it or its promoters in these matters, and no proceedings are pending.",
+      "companyCheck": [
+        [
+          "final",
+          25,
+          "no allegations have been brought or charges framed and no prosecution, complaint or adjudicatory proceedings have been initiated or are pending against our Company, our Promoters"
+        ]
+      ],
+      "explainCheck": [
+        [
+          "final",
+          25,
+          "share purchase cum shareholders agreement dated September 28, 2011"
+        ]
+      ],
+      "draft": {
+        "page": 463,
+        "quote": [
+          "The Ministry of Corporate Affairs, vide its notice dated April 26, 2013, ordered an investigation into the affairs of M/s Rose Valley Real Estate & Construction Limited"
+        ]
+      },
+      "final": {
+        "page": 24,
+        "quote": [
+          "have, in the past, received notices and/or summons from the Serious Fraud Investigation Office of the Ministry of Corporate Affairs",
+          "and our Company has received a notice from the Central Bureau of Investigation, in connection with a transaction involving Rose Valley Real Estate & Construction Limited and its related entities."
+        ]
+      }
+    },
+    {
+      "id": "smaller-offer",
+      "line": [
+        "It is raising ",
+        {
+          "del": "₹300 crore"
+        },
+        {
+          "ins": "₹250 crore"
+        },
+        " in new money"
+      ],
+      "explain": "The part set aside to repay the company’s own loans fell from ₹36.3 crore to ₹29.3 crore. Existing holders also cut the shares they planned to sell, from 71.2 lakh to 62.7 lakh.",
+      "explainCheck": [
+        [
+          "draft",
+          27,
+          "certain outstanding borrowings availed by our 362.96"
+        ],
+        [
+          "final",
+          129,
+          "certain outstanding borrowings availed by our 293.00"
+        ],
+        [
+          "draft",
+          3,
+          "OFFER FOR SALE OF UP TO 7,120,030 EQUITY SHARES"
+        ],
+        [
+          "final",
+          3,
+          "OFFER FOR SALE OF UP TO 6,268,652 EQUITY SHARES"
+        ]
+      ],
+      "draft": {
+        "page": 3,
+        "quote": [
+          "AGGREGATING UP TO ₹3,000.00 MILLION BY OUR COMPANY (“FRESH ISSUE”)"
+        ]
+      },
+      "final": {
+        "page": 3,
+        "quote": [
+          "AGGREGATING UP TO ₹ 2,500.00 MILLION BY OUR COMPANY (“FRESH ISSUE”)"
+        ]
+      }
+    }
+  ],
+  "climbs": [
+    {
+      "to": 1,
+      "toPage": 24,
+      "label": "Notices from the fraud office, the Enforcement Directorate and the CBI",
+      "check": "1. Our Company, certain of our Promoters and a member of our Promoter Group have, in the past, received notices"
+    },
+    {
+      "to": 2,
+      "toPage": 26,
+      "label": "The 2019 SEBI penalty",
+      "check": "2. The Securities and Exchange Board of India has, in the past, passed an adjudication order"
+    }
+  ]
+}

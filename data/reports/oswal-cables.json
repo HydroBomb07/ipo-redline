@@ -1,0 +1,44 @@
+{
+  "slug": "oswal-cables", "order": 1, "company": "Oswal Cables",
+  "business": "Makes conductors and cables for power lines",
+  "bidding": "28 to 30 December 2026",
+  "draft": {"file": "oswal-drhp", "date": "30 September 2025", "url": "https://nsearchives.nseindia.com/corporate/Registration_01102025004718_OswalCableLimitedDRHP.pdf"},
+  "final": {"file": "oswal-rhp", "date": "21 December 2026", "url": "https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf"},
+  "facts": [["draft", 1, "September 30, 2025"], ["final", 1, "December 21, 2026"], ["final", 3, "December 30, 2026"]],
+  "changes": [
+    {
+      "id": "offer-for-sale",
+      "line": ["Existing holders are selling up to ", {"del": "2.22 crore"}, {"ins": "1.27 crore"}, " shares"],
+      "explain": "Four members of the promoter group cut the number of shares they plan to sell by 43%. Money from these shares goes to them, not to the company.",
+      "note": "We did not find a reason for the cut on the pages we cite.",
+      "draft": {"page": 1, "display": "Offer for sale: up to 22,200,000 equity shares", "table": true, "check": ["Up to 22,200,000"]},
+      "final": {"page": 1, "display": "Offer for sale: up to 12,736,000 equity shares", "table": true, "check": ["Up to 12,736,000"]}
+    },
+    {
+      "id": "customs-inquiry",
+      "line": ["Customs intelligence ", {"ins": "opened an inquiry into its export benefits"}],
+      "explain": "The Directorate of Revenue Intelligence is asking whether the company could claim one export benefit on goods already covered by another duty scheme. The summons came a year after the draft was filed.",
+      "company": "The company disputes that it was ineligible. It paid ₹0.59 million (₹5.9 lakh) under protest, and the matter is pending.",
+      "companyCheck": [["final", 438, "paid ₹0.59 million under protest"], ["final", 438, "our Company disputed the alleged ineligibility"], ["final", 438, "the matter is currently pending"]],
+      "draft": {"absent": ["Directorate of Revenue Intelligence", "RoDTEP”) Scheme on exports made under"]},
+      "final": {"page": 438, "quote": ["issued a summons dated October 1, 2026 to our Company under Section 108 of the Customs Act, 1962, in connection with an inquiry into our eligibility to claim benefits under the Remission of Duties and Taxes on Exported Products"]}
+    },
+    {
+      "id": "battery-storage",
+      "line": ["It ", {"ins": "has signed up to build a battery storage plant, a business it has never run"}],
+      "explain": "The company won a contract for a 100 MW battery storage project in Bikaner, Rajasthan, which it will build, own and operate. It lists its lack of experience as a risk.",
+      "draft": {"absent": ["Badnu"], "note": "The draft mentions battery storage as an industry trend, but not this contract."},
+      "final": {"page": 48, "quote": ["Battery energy storage is a new line of business for our Company and we do not have prior experience of developing, owning or operating a battery energy storage system."]}
+    },
+    {
+      "id": "use-of-money",
+      "line": ["Debt repayment gets ", {"del": "₹40 crore"}, {"ins": "₹48 crore"}, " of the new money"],
+      "explain": "More of the money raised will repay loans. The amount for the new project fell from ₹186.2 crore to ₹178.7 crore.",
+      "draft": {"page": 31, "display": "New project: ₹1,861.57 million. Repayment of borrowings: ₹400.00 million", "table": true, "check": ["setting up a new project 1,861.57", "borrowings availed by our Company 400.00"]},
+      "final": {"page": 122, "display": "New project: ₹1,787.35 million. Repayment of borrowings: ₹480.00 million", "table": true, "check": ["setting up a new project 1,787.35", "borrowings availed by our Company 480.00"]}
+    }
+  ],
+  "climbs": [
+    {"from":15,"fromPage":47,"to":4,"toPage":36,"label":"Its day-to-day business used more cash than it brought in","check":"Our Company has experienced negative cash flow from operating activities in"}
+  ]
+}

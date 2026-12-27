@@ -1,0 +1,82 @@
+@font-face{font-family:Anek;src:url(fonts/anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+@font-face{font-family:Anek;src:url(fonts/anek-latin-ext.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap;unicode-range:U+0100-024F,U+20A0-20C0}
+:root{--ink:#141d42;--desk:#dfe7f5;--carbon:#c3d2f0;--blue:#24408e;--paper:#fff;--red:#c4122f;--edge:clamp(1.1rem,5vw,4.5rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 1.125rem/1.5 Anek,"Segoe UI",sans-serif}
+p{margin:0 0 .8em;max-width:62ch}
+a{color:inherit;text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+del{color:var(--blue);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:.09em}
+ins{color:var(--red);text-decoration:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-99rem}
+.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:2}
+.top{display:flex;justify-content:space-between;align-items:center;padding:1rem var(--edge)}
+.top a{padding:.4rem 0}
+.brand{font-weight:700;font-size:1.3rem;text-decoration:none}
+.brand span{color:var(--red);border-bottom:3px solid}
+main{padding:0 var(--edge)}
+h1,h2,h3{margin:0;text-wrap:balance}
+
+.redline{font-weight:600;font-stretch:80%;line-height:1.06;letter-spacing:-.012em}
+.redline del{font-weight:400}
+.keep{white-space:nowrap}
+
+.hero{padding:clamp(1.5rem,5vw,3.5rem) 0 clamp(3rem,7vw,5rem)}
+.hero h1{font-size:clamp(1.35rem,2.4vw,1.8rem);font-weight:500;line-height:1.25;max-width:32ch}
+.lines{list-style:none;margin:clamp(2rem,5vw,3.5rem) 0;padding:0;display:grid;gap:clamp(2.4rem,5vw,4rem)}
+.lines a{display:block;text-decoration:none;max-width:62rem}
+.lines .who{display:block;font-size:1.125rem}
+.lines .redline{display:block;font-size:clamp(2.3rem,6.6vw,5rem);margin:.15em 0 .22em}
+.more{text-decoration:underline;text-underline-offset:.18em}
+.lines a:hover .more{color:var(--red)}
+.key{max-width:58ch}
+/* One moment of motion: the pen strikes out the draft wording. */
+.hero .redline del{text-decoration:none;background:linear-gradient(var(--red),var(--red)) 0 56%/100% .08em no-repeat;animation:strike .7s .35s cubic-bezier(.6,0,.2,1) backwards}
+@keyframes strike{from{background-size:0 .08em}}
+
+.found,.method{padding:clamp(2.5rem,6vw,4.5rem) 0;display:grid;gap:0 3rem}
+.found{background:var(--paper);margin:0 calc(var(--edge)*-1);padding-inline:var(--edge)}
+.found h2,.method h2,.others h2{margin-bottom:.6em;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:600;font-stretch:85%;line-height:1.15}
+.method ol{margin:0;padding-left:1.3em;max-width:62ch}
+.method li{margin-bottom:.7em;padding-left:.3em}
+@media(min-width:56rem){.found,.method{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}.found h2,.method h2{grid-row:1/9}}
+
+.intro{padding:clamp(1.5rem,5vw,3.5rem) 0 1rem}
+.intro h1{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:700;font-stretch:85%;line-height:1.1;margin-bottom:.35em}
+.lede{font-size:1.25rem;line-height:1.4}
+.change{padding:clamp(2.4rem,6vw,4.5rem) 0;scroll-margin-top:1rem;max-width:72rem}
+.change .redline{font-size:clamp(1.95rem,4.6vw,3.4rem);max-width:min(100%,56rem)}
+.words{margin:1.2rem 0 1.8rem}
+.reply{border-left:4px solid var(--ink);padding-left:.9rem}
+.pair{display:grid}
+.sheet{padding:1.2rem 1.25rem 1.3rem;font-family:"Times New Roman",Tinos,"Liberation Serif",serif;min-width:0}
+.sheet h3{font:600 1.05rem/1.3 Anek,"Segoe UI",sans-serif;display:flex;justify-content:space-between;gap:1rem;margin-bottom:.8rem}
+.sheet h3 span{font-weight:400}
+.draft{background:var(--carbon);color:var(--blue);padding-bottom:3rem;margin-right:1.25rem}
+.final{background:var(--paper);margin:-1.6rem 0 0 1.25rem;box-shadow:-2px -2px 0 var(--desk)}
+blockquote,.figure{margin:0 0 .8rem;font-size:1.2rem;line-height:1.45;overflow-wrap:anywhere}
+.blank p{font:400 1.15rem/1.45 Anek,"Segoe UI",sans-serif;margin:0}
+.kind,.cite{font:400 1rem/1.4 Anek,"Segoe UI",sans-serif;margin:0 0 .3rem}
+.cite a{display:inline-block;padding:.35rem 0}
+@media(min-width:48rem){
+.pair{grid-template-columns:5fr 6fr;align-items:start}
+.draft{margin:0;padding:1.6rem 3.4rem 2.6rem 1.8rem;min-height:12rem}
+.final{margin:2.2rem 0 0 -1.6rem;padding:1.6rem 1.8rem 1.6rem 2rem;min-height:12rem}
+}
+.others{padding:3rem 0 4rem}
+.others ul{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:1.6rem}
+.others a{display:block;text-decoration:none}
+.others strong{display:block;font-weight:500;text-decoration:underline;text-underline-offset:.18em}
+.others .redline{font-size:1.6rem}
+footer{background:var(--ink);color:#fff;padding:2.2rem var(--edge) 2.6rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .redline del{animation:none}}
+@media print{.top,.others{display:none}}
+
+.ranking ul,.climbs{list-style:none;padding:0;margin:1.25rem 0;max-width:46rem}
+.ranking li,.climbs li{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid #b9c4dc}
+.move{font-weight:600;white-space:nowrap}
+.ranking li .cite,.climbs li .cite{display:block;margin-top:.15rem}
+.ranking em,.climbs em{font-style:normal;opacity:.8}
+@media(max-width:30rem){.ranking li,.climbs li{grid-template-columns:1fr;gap:.2rem}}

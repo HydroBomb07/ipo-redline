@@ -1,0 +1,66 @@
+{
+  "oswal-cables": {
+    "reportHash": "3623c8836d7af065e1f982abb82b2649ebc887fd71aab539401de42351b408a9",
+    "checks": 19,
+    "documents": {
+      "draft": {
+        "pages": 488,
+        "megabytes": 10,
+        "sha256": "8d455a1013fa1177b10bced8fc82adbb10324251558fae631093cf619bdb53d9"
+      },
+      "final": {
+        "pages": 549,
+        "megabytes": 10,
+        "sha256": "67aa605de576ac5e2d9c8d05dbb3316da96743fa77170bcf1e31bb80bb588fba"
+      }
+    }
+  },
+  "shriram-food": {
+    "reportHash": "b5aa828db1d5b0bf49ef142650986d12ca02bf73472fc73d0be89ff27517c7d7",
+    "checks": 22,
+    "documents": {
+      "draft": {
+        "pages": 463,
+        "megabytes": 15,
+        "sha256": "4ae6434f4092b356eaddb46b34fa189492309ff081632f4ab1b278d7f21680e0"
+      },
+      "final": {
+        "pages": 480,
+        "megabytes": 25,
+        "sha256": "d9fbe4a4328f7161001381d38bedb340451c3c9ae2a8a4a56fcef54121ffd284"
+      }
+    }
+  },
+  "transline-technologies": {
+    "reportHash": "c5ffde11dcce01faec5a5abd00255011050c679936087a0801a601faa9746d97",
+    "checks": 20,
+    "documents": {
+      "draft": {
+        "pages": 456,
+        "megabytes": 7,
+        "sha256": "aedb0d56e64e63aa9132485be6a3a94fa380be90222de7332f4847cfc28b9d93"
+      },
+      "final": {
+        "pages": 493,
+        "megabytes": 5,
+        "sha256": "53e75a216d5ac0b605036dacb851d8281a5f03458f60292f2dc6076c9f5c154c"
+      }
+    }
+  },
+  "hotel-polo-towers": {
+    "reportHash": "fb2540131bb4b3e2f5ccd8e9ac3cbb21f174492d8826d397fa4c1c9f252cac69",
+    "checks": 25,
+    "documents": {
+      "draft": {
+        "pages": 593,
+        "megabytes": 13,
+        "sha256": "d926fe9ed20932912b81640657a6b3ff138a7dffc5cbab4a436bdfdc0d2ac805"
+      },
+      "final": {
+        "pages": 623,
+        "megabytes": 15,
+        "sha256": "1034c9fe7adff6b33a3abd01cf3262687d3726096c547af389b27e223fee1810"
+      }
+    }
+  }
+}

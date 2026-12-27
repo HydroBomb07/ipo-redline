@@ -1,0 +1,6 @@
+{
+  "name": "ipo-redline", "version": "0.1.0", "private": true, "type": "module", "license": "MIT",
+  "description": "Shows what Indian companies changed between their draft and final IPO prospectus",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node scripts/check-engine.mjs", "compare": "node scripts/compare.mjs", "fetch": "node scripts/fetch.mjs", "verify": "node scripts/verify.mjs", "build": "node scripts/build.mjs", "preview": "node scripts/serve.mjs" }
+}

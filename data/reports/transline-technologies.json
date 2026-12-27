@@ -1,0 +1,42 @@
+{
+  "slug": "transline-technologies", "order": 3, "company": "Transline Technologies",
+  "business": "Supplies surveillance and biometric systems",
+  "bidding": "28 to 30 December 2026",
+  "draft": {"file": "transline-drhp", "date": "7 August 2025", "url": "https://www.bseindia.com/corporates/download/348035/IPO%20Prior/TTL_DRHP_20250807173504.pdf"},
+  "final": {"file": "transline-rhp", "date": "17 December 2026", "url": "https://translineindia.com/documents/ipo-documents/rhp.pdf"},
+  "facts": [["draft", 1, "August 7, 2025"], ["final", 1, "December 17, 2026"]],
+  "changes": [
+    {
+      "id": "whistleblower",
+      "line": ["An anonymous whistleblower ", {"ins": "sent a complaint to the company and to SEBI"}],
+      "explain": "The complaint arrived about seven weeks after the draft was filed. The final prospectus says it contains allegations against the company, its promoters and directors, but the passage we cite does not say what they are.",
+      "company": "In a letter to SEBI on 13 October 2025, the company denied all the allegations \"to the extent applicable\" to it, its promoters and directors. It says it has heard nothing further from the sender.",
+      "companyCheck": [["final", 38, "dated October 13, 2025, denying all allegations contained in the complaint to the extent applicable to us, our Promoters and Directors"], ["final", 38, "has received any further complaint or correspondence from the said individual/entity"]],
+      "draft": {"absent": ["anonymous whistleblower", "whistleblower complaint"]},
+      "final": {"page": 38, "quote": ["Post filing of the DRHP, our Company received an anonymous whistleblower complaint on September 26, 2025, which was also addressed, inter alia, to the Securities and Exchange Board of India"]}
+    },
+    {
+      "id": "quarterly-loss",
+      "line": ["It ", {"ins": "lost ₹2.27 crore in April to June 2026"}],
+      "explain": "This quarter came after the draft. The company made a profit of ₹70.28 crore in the full year before it.",
+      "explainCheck": [["final", 51, "Fiscal 2026 702.77"]],
+      "company": "The company blames fewer projects completed in the quarter while fixed costs continued.",
+      "companyCheck": [["final", 51, "primarily due to relatively lower project execution and revenue generation during the period"]],
+      "draft": {"absent": ["experienced loss of", "June 30, 2026"]},
+      "final": {"page": 51, "quote": ["Our Company has experienced loss of ₹ 22.70 million during three months ended June 30, 2026."]}
+    },
+    {
+      "id": "customs-duty",
+      "line": ["Customs ", {"ins": "proposes 7.5% duty on fingerprint scanners it declared duty-free"}],
+      "explain": "The dispute covers 256 scanners imported in August 2025, after the draft was filed. The question is whether the duty rate should be 0% or 7.5%.",
+      "explainCheck": [["final", 54, "256 pieces of Fingerprint Scanner"]],
+      "company": "The company gave customs a ₹0.61 million (₹6.1 lakh) bank guarantee and sent a detailed reply on 5 February 2026.",
+      "companyCheck": [["final", 54, "Bank Guarantee of ₹0.61 million"], ["final", 54, "detailed reply dated February 5, 2026"]],
+      "draft": {"absent": ["50/2025-26", "Fingerprint Scanner RS-G10I"]},
+      "final": {"page": 54, "quote": ["Show Cause Notice No. 50/2025-26 dated January 8, 2026, has proposed classification under CTH 85437099 as a standalone biometric device with a specific function attracting Basic Customs Duty at 7.5%."]}
+    }
+  ],
+  "climbs": [
+    {"from":21,"fromPage":49,"to":9,"toPage":30,"label":"Its day-to-day business used more cash than it brought in","check":"We have experienced negative cash flows generated from operating activities in"}
+  ]
+}

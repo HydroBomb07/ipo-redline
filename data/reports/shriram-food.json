@@ -1,0 +1,39 @@
+{
+  "slug": "shriram-food", "order": 2, "company": "Shriram Food Industry",
+  "business": "Processes, trades and exports rice",
+  "bidding": "28 to 30 December 2026",
+  "draft": {"file": "shriram-drhp", "date": "11 September 2025", "url": "https://www.bseindia.com/corporates/download/336246/IPO%20Prior/SFIL_DRHP_11092025_20250911234844.pdf"},
+  "final": {"file": "shriram-rhp", "date": "19 December 2026", "url": "https://www.shriramfood.com/wp-content/uploads/2026/12/Shriram-Food-Industry-Limited-RHP.pdf"},
+  "facts": [["draft", 1, "September 11, 2025"], ["final", 1, "December 19, 2026"]],
+  "changes": [
+    {
+      "id": "china-suspension",
+      "line": ["China ", {"ins": "suspended its registration to export rice there"}],
+      "explain": "Chinese customs did not accept some of its broken rice in March 2026, six months after the draft was filed. China made up 16.59% of revenue in the year to March 2026. In April to June 2026, returned shipments pushed China revenue below zero, to minus ₹4.96 crore.",
+      "explainCheck": [["final", 127, "constituting 16.59% of our revenue from operations"], ["final", 34, "In March 2026, certain consignments of non-basmati broken rice"]],
+      "company": "The company says the rice was inspected and certified before shipping, and that it has taken the matter up with APEDA, India's farm-export agency.",
+      "companyCheck": [["final", 34, "had been inspected and certified prior to shipment"], ["final", 34, "our Company has taken up the matter with the Agricultural and Processed Food Products Export Development Authority"]],
+      "draft": {"absent": ["GACC has suspended", "General Administration of Customs of the People"]},
+      "final": {"page": 34, "quote": ["GACC has suspended our Company's registration for the export of rice to China, pending review.", "Until the suspension is revoked, we will not be able to export rice to China, and there can be no assurance as to when, or whether, it will be revoked.", "our revenue from China for the three-month period ended June 30, 2026 was ₹(495.92) lakhs"]}
+    },
+    {
+      "id": "who-is-selling",
+      "line": ["Greta Industries is selling up to ", {"del": "33.8 lakh"}, {"ins": "47 lakh"}, " shares"],
+      "explain": "Two promoter companies are selling, and they changed the split between them. Orient Dealtrade now sells up to 5 lakh shares instead of 18.2 lakh. The total stays at 52 lakh.",
+      "draft": {"page": 2, "quote": ["COMPRISING UP TO 18,20,000 EQUITY SHARES", "BY ORIENT DEALTRADE PRIVATE LIMITED AND UP TO 33,80,000 EQUITY SHARES", "BY GRETA INDUSTRIES PTE LIMITED"]},
+      "final": {"page": 3, "quote": ["COMPRISING UP TO 5,00,000 EQUITY SHARES", "BY ORIENT DEALTRADE PRIVATE LIMITED AND UP TO 47,00,000 EQUITY SHARES", "BY GRETA INDUSTRIES PTE LIMITED"]}
+    },
+    {
+      "id": "largest-customer",
+      "line": ["Its largest customer brings in ", {"del": "12.72%"}, {"ins": "33.14%"}, " of yearly revenue"],
+      "explain": "The draft's latest full year was the year to March 2025. The final adds the year to March 2026, when one customer accounted for a third of revenue.",
+      "note": "The company says the two years may not be comparable, because the newer figures include a subsidiary.",
+      "noteCheck": [["final", 40, "may not be comparable with Fiscal 2025"]],
+      "draft": {"page": 195, "display": "Top 1 customer, Fiscal 2025: ₹17,298.25 lakh, 12.72% of revenue", "table": true, "check": ["Top 1 Customer 17,298.25 12.72%"]},
+      "final": {"page": 40, "display": "Top 1 customer, Fiscal 2026: ₹44,615.78 lakh, 33.14% of revenue", "table": true, "check": ["Top 1 7,095.88 13.99% 44,615.78 33.14%"]}
+    }
+  ],
+  "climbs": [
+    {"from":21,"fromPage":58,"to":4,"toPage":37,"label":"Possible debts that may have to be paid later","check":"We have contingent liabilities, and our financial condition could be adversely affected"}
+  ]
+}
