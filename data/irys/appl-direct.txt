@@ -1,0 +1,38 @@
+All ten RHP risks have a counterpart in the DRHP. Two moved up by at least 10 places: order-book realization (33 → 6, up 27 places) and restrictive financing covenants (40 → 10, up 30 places). 11 12 19 20
+
+RHP no.	Risk	DRHP no.
+1	Revenue concentration among key customers 1	1 2
+2	Dependence on a limited number of raw material suppliers 3	2 4
+3	Subsidiary’s container manufacturing and trading beyond the objects in its memorandum of association 5	8 6
+4	Underutilization of manufacturing capacity 7	3 8
+5	Geographic concentration in Gujarat 9	5 10
+6	Risk that order-book revenue is delayed or falls short 11	33 12
+7	Working capital requirements 13	4 14
+8	Liquidated damages for delays in container manufacturing for the subsidiary 15	6 16
+9	Loss of export incentives or failure to meet export obligations 17	7 18
+10	Restrictive financing covenants 19	40 20
+
+I matched risks by substance. RHP No. 1 measures dependence on the top ten customers, while DRHP No. 1 emphasizes the subsidiary and a limited customer base. RHP No. 3 reports penalties already imposed for the same conduct that DRHP No. 8 identified as a potential basis for penalties. 1 2 5 6
+
+References
+
+[1] appl-final-risks.txt, Risk Factor No. 1
+[2] appl-draft-risks.txt, Risk Factor No. 1
+[3] appl-final-risks.txt, Risk Factor No. 2
+[4] appl-draft-risks.txt, Risk Factor No. 2
+[5] appl-final-risks.txt, Risk Factor No. 3
+[6] appl-draft-risks.txt, Risk Factor No. 8
+[7] appl-final-risks.txt, Risk Factor No. 4
+[8] appl-draft-risks.txt, Risk Factor No. 3
+[9] appl-final-risks.txt, Risk Factor No. 5
+[10] appl-draft-risks.txt, Risk Factor No. 5
+[11] appl-final-risks.txt, Risk Factor No. 6
+[12] appl-draft-risks.txt, Risk Factor No. 33
+[13] appl-final-risks.txt, Risk Factor No. 7
+[14] appl-draft-risks.txt, Risk Factor No. 4
+[15] appl-final-risks.txt, Risk Factor No. 8
+[16] appl-draft-risks.txt, Risk Factor No. 6
+[17] appl-final-risks.txt, Risk Factor No. 9
+[18] appl-draft-risks.txt, Risk Factor No. 7
+[19] appl-final-risks.txt, Risk Factor No. 10
+[20] appl-draft-risks.txt, Risk Factor No. 40

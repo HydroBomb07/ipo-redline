@@ -1,0 +1,40 @@
+The biggest changes are the higher cost of the Vapi expansion, the jump in dependence on the largest customer, and the sharp fall in unsecured loans. I ranked the changes by their likely importance to an ordinary investor. Page numbers are the PDF page numbers marked in the attachments.
+
+Rank	Change and why it matters	Exact quote from the RHP	PDF pages
+1	The Vapi expansion is more expensive, even though less IPO money is earmarked for it. Estimated cost rose from ₹3,977.44 million to ₹4,639.79 million, up about 17%. Planned use of net IPO proceeds fell from ₹3,100 million to ₹2,725 million, and the final reports ₹1,688.70 million already deployed. 1 2	“Proposed Greenfield Project Cost (A) 4,639.79”	DRHP 39, RHP 25
+2	The largest customer accounted for nearly a quarter of annual sales. Its share rose from 12.08% in FY2025 to 23.49% in FY2026, then was 6.46% in the June 2026 quarter. The swings matter because the company relies on purchase orders and has no long-term contracts with its top customers. 3 4 5	“Top customer 68.65 6.46 956.67 23.49 437.86 12.08 195.17 8.14”	DRHP 34, RHP 24–25
+3	Unsecured loans repayable on demand fell sharply. The draft reported ₹768.28 million at July 31, 2025. The final reports ₹11.49 million at October 31, 2026, reducing the amount exposed to a sudden repayment demand. 6 7	“As of October 31, 2026, our Company has unsecured loans amounting to ₹ 11.49 million.”	DRHP 49, RHP 37
+4	Most of the expansion’s equipment and related costs are still exposed to delays or price increases. The draft said orders had yet to be placed. The final reports ₹333 million of orders against ₹2,856.39 million in plant, machinery, equipment and related costs. 8 9	“the balance plant, machinery, equipment and others cost amounts to ₹ 2,523.39 million, which is 88.34%”	DRHP 40, RHP 31
+5	Annual factory utilization improved ahead of the expansion. Aggregate utilization rose from 74.29% in FY2025 to 83.38% in FY2026. The final also gives a 13.37% figure for the three months ended June 30, 2026. That figure covers a quarter, so the annual figures are the basis for the year-over-year comparison. 10 11	“The aggregate capacity utilization of our Manufacturing Facilities was 13.37%, 83.38%, 74.29% and 71.27%”	DRHP 40, RHP 33–34
+6	The company received a partial insurance payout for the fatal Vapi fire. The draft disclosed the ₹186.94 million claim. The final says ₹137.10 million was received in April 2026, about 73% of the claim. 12 13	“we have received ₹137.10 million in April 2026 towards partial settlement of the insurance claim of ₹186.94 million.”	DRHP 32, RHP 22
+7	The company reports more tax proceedings against it, while the amount shown against directors and promoters fell. Company tax proceedings rose from one to three, and the aggregate amount shown against the company rose from ₹2.58 million to ₹8.38 million. The final expressly includes non-material civil cases in its aggregate, which affects comparability. The figure shown in both the director and promoter rows fell from ₹274.85 million to ₹82.38 million. The rows overlap. 14 15 16	“Against our Company Nil 3 1 Not applicable 1 1 8.38”	DRHP 45, RHP 32–33
+8	The final adds a record of pollution-control inspections. The draft warned generally that environmental approvals could affect operations. The final gives specific Gujarat Pollution Control Board actions, including a trial-run revocation at Unit III and a later inspection entry recording compliance with a revocation order. 17 18 19	“GPCB issued a trial run revocation from May 10, 2023 to October 13, 2023”	DRHP 49, RHP 35–36
+9	CRISIL upgraded the long- and short-term credit ratings. The draft showed BBB/Positive and A3+. The final shows BBB+/Stable and A2, a better assessment of the company’s ability to service its bank facilities. 20 21	“We have been assigned a long term rating of CRISIL BBB+/Stable and a short-term rating of CRISIL A2 by CRISIL on November 9, 2026.”	DRHP 54–55, RHP 48
+10	The final gives investors newer earnings figures, but the valuation table still has blanks. The draft already warned that investors could struggle to resell at the issue price. The added RHP risk factor gives June-quarter earnings and a floor- and cap-price valuation table, with [●] placeholders for both multiples in the supplied chapter. 22 23 24	“Our revenue from operations for the three months period ended June 30, 2026 was ₹ 1,062.60 million and restated profit for the three months period ended June 30, 2026 was ₹ 252.50 million.”	DRHP 64, RHP 50
+
+References
+
+[1] supreet-draft-risks.txt, Risk 10, project funding table
+[2] supreet-final-risks.txt, Risk 5, project funding table
+[3] supreet-draft-risks.txt, Risk 4, customer revenue table
+[4] supreet-final-risks.txt, Risk 4, customer revenue table
+[5] supreet-final-risks.txt, Risk 4, purchase orders
+[6] supreet-draft-risks.txt, Risk 30
+[7] supreet-final-risks.txt, Risk 20
+[8] supreet-draft-risks.txt, Risk 12
+[9] supreet-final-risks.txt, Risk 13
+[10] supreet-draft-risks.txt, Risk 13
+[11] supreet-final-risks.txt, Risk 16
+[12] supreet-draft-risks.txt, Risk 1
+[13] supreet-final-risks.txt, Risk 1
+[14] supreet-draft-risks.txt, Risk 21, litigation table
+[15] supreet-final-risks.txt, Risk 14, litigation table
+[16] supreet-final-risks.txt, Risk 14, litigation table notes
+[17] supreet-draft-risks.txt, Risk 29
+[18] supreet-final-risks.txt, Risk 18, Unit III inspection entry
+[19] supreet-final-risks.txt, Risk 18, October 1, 2024 inspection entry
+[20] supreet-draft-risks.txt, Risk 43
+[21] supreet-final-risks.txt, Risk 43
+[22] supreet-draft-risks.txt, Risk 65
+[23] supreet-final-risks.txt, Risk 50, June-quarter results
+[24] supreet-final-risks.txt, Risk 50, valuation table

@@ -1,0 +1,40 @@
+All ten of the final prospectus’s top risks appeared on the draft’s list. Three moved up at least 10 places.
+
+Final (RHP)	Risk	Draft (DRHP)	Rank change
+1	Dependence on government contracts [1]2	7	Up 6
+2	Dependence on third-party suppliers and exposure to supply disruptions and price volatility [3]4	9	Up 7
+3	Revenue concentration among the top 10 customers [5]6	1	Down 2
+4	Timely execution of the order book and conversion into revenue or profit [7]8	2	Down 2
+5	Dependence on video surveillance, biometrics, and IT infrastructure [9]10	3	Down 2
+6	Working capital requirements and potential need for additional financing [11]12	4	Down 2
+7	Contract losses, disputes, or penalties from cost overruns, delays, or failure to meet specifications [13]14	14	Up 7
+8	Inability to pass on cost increases to customers and manage unbilled revenue [15]16	18	Up 10
+9	Negative operating cash flows [17]18	21	Up 12
+10	Software defects, integration failures, or operational errors [19]20	26	Up 16
+
+New to the list: None.
+
+At least 10 places lower in the draft: Passing on cost increases and managing unbilled revenue (18 → 8), negative operating cash flows (21 → 9), and software defects, integration failures, or operational errors (26 → 10). [15][16][17][18][19]20
+
+References
+
+[1] transline-final-risks.txt, Risk 1
+[2] transline-draft-risks.txt, Risk 7
+[3] transline-final-risks.txt, Risk 2
+[4] transline-draft-risks.txt, Risk 9
+[5] transline-final-risks.txt, Risk 3
+[6] transline-draft-risks.txt, Risk 1
+[7] transline-final-risks.txt, Risk 4
+[8] transline-draft-risks.txt, Risk 2
+[9] transline-final-risks.txt, Risk 5
+[10] transline-draft-risks.txt, Risk 3
+[11] transline-final-risks.txt, Risk 6
+[12] transline-draft-risks.txt, Risk 4
+[13] transline-final-risks.txt, Risk 7
+[14] transline-draft-risks.txt, Risk 14
+[15] transline-final-risks.txt, Risk 8
+[16] transline-draft-risks.txt, Risk 18
+[17] transline-final-risks.txt, Risk 9
+[18] transline-draft-risks.txt, Risk 21
+[19] transline-final-risks.txt, Risk 10
+[20] transline-draft-risks.txt, Risk 26

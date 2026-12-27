@@ -1,0 +1,45 @@
+Oswal Cables IPO | 10 changes that matter most to an ordinary investor
+
+The RHP shows a business with more debt, a much larger operating cash outflow, and higher recent dependence on its biggest customers and suppliers. It also shows progress at the new Jaipur plant and adds a battery-storage project in a business the company has never operated. I ranked the changes by their likely effect on cash flow, earnings, and execution risk.
+
+Page numbers below are the PDF page numbers marked in the supplied extracts. The RHP adds FY2026 and the six months ended September 30, 2026, while dropping FY2023 from most tables. I identify interim figures where they are compared with full-year figures.
+
+Rank	What changed and why it matters	Exact quote from the RHP	PDF pages
+1	Operating cash burn became much larger. The DRHP reported a ₹3.88 million operating cash outflow in FY2023. The RHP reports ₹525.01 million in FY2026, as rising receivables and inventory absorbed cash despite positive operating profit before working-capital changes. [1]2	“Our Company recorded negative cash flows from operating activities of ₹ 525.01 million in Fiscal 2026, primarily on account of an increase in our working capital requirements.”	DRHP 47 · RHP 37
+2	Debt more than doubled, and more IPO proceeds are earmarked for repayment. Disclosed debt rose from ₹2,157 million on September 15, 2025 to ₹4,857.71 million on November 30, 2026. The planned repayment rose from ₹400 million to up to ₹480 million, about 10% of the latest disclosed debt. [3][4]5	“We intend to utilize up to ₹ 480.00 million from the Net Proceeds towards the repayment or prepayment of all or a portion of certain borrowings availed by us.”	DRHP 44–45 · RHP 49
+3	More money is tied up in unpaid customer bills. Trade receivables rose from ₹1,231.12 million at FY2025 year-end to ₹2,305.11 million at FY2026 year-end and ₹3,700.43 million at September 30, 2026. The ₹46.03 million FY2024 write-off was already in the draft. The material update is the rise in outstanding balances, which increases the company’s need for cash while it waits to be paid. [6]7	“Any recurrence or continuation of such receivables-related issues may adversely affect our liquidity, cash flows, working capital position and results of operations.”	DRHP 48–49 · RHP 37
+4	Customer concentration rebounded, and the largest customer has no long-term contract. The draft put the top ten at 67.53% of FY2025 operating revenue. The RHP shows 57.80% in FY2026 and 78.78% in the latest six months, when the largest customer alone accounted for 21.58%. A cut in orders from one large buyer could materially affect sales. [8][9]10	“We have no long term contract with our top 1 customer.”	DRHP 38–39 · RHP 34–35
+5	Export exposure shifted sharply toward North America. North America went from 2.91% of exports in the draft’s FY2025 table to 71.34% in the RHP’s latest six months. The RHP also links higher export sales, including sales to U.S. customers, to longer credit and transit periods. The shift matters for both sales concentration and cash collection. [11][12]13	“The increase in trade receivables and inventories was on account of higher export sales, including to customers in the USA, with longer credit and transit periods, and higher inventory of raw materials and finished goods to execute orders in hand.”	DRHP 47 · RHP 37, 50–51
+6	Raw-material purchases became more concentrated. The draft showed the top ten suppliers at 69.81% of FY2025 purchases. The RHP shows 73.15% in FY2026 and 84.79% in the latest six months, with the largest supplier alone at 38.19%. A disruption or unfavorable pricing at one supplier can now affect a larger share of purchases. [14][15]16	“An inability to find alternate sources of raw materials may affect our operations and financial performance.”	DRHP 41, 43 · RHP 38–39
+7	The new Jaipur plant has started partial production, but the original plant still dominates. The proposed allocation fell from ₹1,861.57 million to up to ₹1,787.35 million. The RHP says Jaipur Unit II had generated no revenue through September 30, 2026, while Unit I still accounted for 81.11% of operating revenue in that half-year. The new plant’s contribution depends on completing the project and securing enough orders. [17][18]19	“The Proposed Project,is under implementation and we have partially commenced production of certain of our existing conductors there, and the commercial operation date is expected by end of Fiscal 2027.”	DRHP 42–43, 51–52 · RHP 36, 41
+8	A battery-storage contract adds a new business risk. The RHP discloses a 100 MW / 200 MWh build-own-operate project in Bikaner. It requires significant capital, and missed commissioning or performance requirements can trigger penalties, a draw on performance security, or termination. [20]21	“Battery energy storage is a new line of business for our Company and we do not have prior experience of developing, owning or operating a battery energy storage system.”	DRHP no counterpart · RHP 48–49
+9	Auditors now draw attention to a pending U.S. duty refund. The draft already disclosed audit emphasis-of-matter items. The RHP adds an interim disclosure of a ₹52.40 million refund claim. The company expects payment in FY2027, subject to U.S. Customs processing, so the timing of the cash receipt remains uncertain. [22]23	“The Holding Company expects to receive such refund during the financial year 2026-27, subject to completion of applicable procedures and processing by the relevant U.S. Customs authorities.”	DRHP 46–47 · RHP 40
+10	The RHP makes future spending commitments and guarantee exposure more visible. The draft disclosed ₹33.77 million of contingent liabilities and commitments at March 31, 2025. The RHP separately presents ₹26.76 million of contingent liabilities, ₹532.33 million of capital commitments, and a ₹1,199.32 million line for guarantees, letters of credit, and factoring facilities at September 30, 2026. These are distinct exposures with different implications for future cash needs. [24][25]26	“As of September 30, 2026, our contingent liabilities aggregated to ₹ 26.76 million and capital commitments aggregared to ₹ 532.33 million (to the extent not provided for) as disclosed in the notes to our Restated Financial Information.”	DRHP 60–61 · RHP 42
+References
+
+[1] DRHP, Risk Factor 15, PDF p. 47
+[2] RHP, Risk Factor 4, PDF p. 37
+[3] DRHP, Risk Factor 12, debt balance, PDF p. 44
+[4] DRHP, Risk Factor 12, planned repayment, PDF pp. 44–45
+[5] RHP, Risk Factor 24, PDF p. 49
+[6] DRHP, Risk Factor 19, receivables table, PDF p. 49
+[7] RHP, Risk Factor 5, PDF p. 37
+[8] DRHP, Risk Factor 1, customer table, PDF p. 39
+[9] RHP, Risk Factor 1, customer table, PDF p. 35
+[10] RHP, Risk Factor 1, contract disclosure, PDF p. 35
+[11] DRHP, Risk Factor 16, export table, PDF p. 47
+[12] RHP, Risk Factor 26, export table, PDF p. 51
+[13] RHP, Risk Factor 4, export collection and transit periods, PDF p. 37
+[14] DRHP, Risk Factor 9, supplier table, PDF p. 43
+[15] RHP, Risk Factor 7, supplier table, PDF p. 39
+[16] RHP, Risk Factor 7, sourcing risk, PDF p. 38
+[17] DRHP, Risk Factor 23, project funding, PDF p. 51
+[18] RHP, Risk Factor 3, facility revenue and production status, PDF p. 36
+[19] RHP, Risk Factor 10, project funding and implementation, PDF p. 41
+[20] RHP, Risk Factor 23, contract and operating experience, PDF p. 48
+[21] RHP, Risk Factor 23, contract penalties, PDF p. 49
+[22] DRHP, Risk Factor 14, audit emphasis of matter, PDF pp. 46–47
+[23] RHP, Risk Factor 9, interim duty-refund disclosure, PDF p. 40
+[24] DRHP, Risk Factor 46, PDF p. 61
+[25] RHP, Risk Factor 11, liabilities and commitments, PDF p. 42
+[26] RHP, Risk Factor 11, guarantee and credit facilities table, PDF p. 42

@@ -1,0 +1,35 @@
+Final (RHP) No.	Risk	Draft (DRHP) No.
+1	Dependence on rice exports and third-party processors [1]2	1
+2	Revenue concentration in a limited number of rice categories [3]4	2
+3	Paddy and raw rice supply, pricing, and working capital needs [5]6	3
+4	Contingent liabilities [7]8	21
+5	No anchor investor allocation and a 1% cap on allocation to qualified institutional buyers (QIBs) 9	Not on the draft’s list
+6	Manufacturing slowdown or shutdown, particularly at Nagpur [10]11	4
+7	Reliance on procurement agents and brokers [12]13	5
+8	Customer concentration [14]15	6
+9	Exchange rate fluctuations [16]17	7
+10	Risks arising from association with the Greta Group [18]19	8
+New to the list: No anchor investor allocation and a 1% cap on QIB allocation, which the final prospectus links to a lack of institutional price validation and potentially greater post-listing volatility. 9
+At least 10 places lower in the draft: Contingent liabilities rose 17 places, from draft No. 21 to final No. 4. [7]8
+
+References
+
+[1] shriram-final-risks.txt, 1.
+[2] shriram-draft-risks.txt, 1.
+[3] shriram-final-risks.txt, 2.
+[4] shriram-draft-risks.txt, 2.
+[5] shriram-final-risks.txt, 3.
+[6] shriram-draft-risks.txt, 3.
+[7] shriram-final-risks.txt, 4.
+[8] shriram-draft-risks.txt, 21.
+[9] shriram-final-risks.txt, 5.
+[10] shriram-final-risks.txt, 6.
+[11] shriram-draft-risks.txt, 4.
+[12] shriram-final-risks.txt, 7.
+[13] shriram-draft-risks.txt, 5.
+[14] shriram-final-risks.txt, 8.
+[15] shriram-draft-risks.txt, 6.
+[16] shriram-final-risks.txt, 9.
+[17] shriram-draft-risks.txt, 7.
+[18] shriram-final-risks.txt, 10.
+[19] shriram-draft-risks.txt, 8.

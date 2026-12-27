@@ -1,0 +1,38 @@
+All ten of the final prospectus’s top risks were already on the draft’s numbered list. Seven moved up at least 10 places.
+
+Final (RHP)	Risk	Draft (DRHP)	Places higher in final
+1	Competitive bidding and failure to complete projects on time 1	1 2	0
+2	Dependence on tenders from public sector undertakings 3	2 4	0
+3	Gujarat proceedings concerning the company’s ‘AA’ contractor registration 5	6 6	3
+4	Negative cash flow from operating and investing activities 7	26 8	22
+5	Orders for capital expenditure to be funded from net proceeds have yet to be placed 9	52 10	47
+6	Outstanding legal proceedings involving the company and its promoters 11	22 12	16
+7	Matters emphasized by the statutory auditors in their examination report 13	21 14	14
+8	Assumptions and estimates underlying the use of fresh issue proceeds for working capital 15	55 16	47
+9	Dependence on construction demand and budget allocations 17	48 18	39
+10	Defaults or delays in paying statutory dues 19	33 20	23
+
+The seven that moved up at least 10 places were negative cash flow, unplaced capital expenditure orders, outstanding legal proceedings, auditors’ emphasis of matters, working capital funding assumptions, construction demand and budget allocations, and statutory payment defaults or delays. None was new to the list.
+
+References
+
+[1] krishna-final-risks.txt, Risk Factor 1
+[2] krishna-draft-risks.txt, Risk Factor 1
+[3] krishna-final-risks.txt, Risk Factor 2
+[4] krishna-draft-risks.txt, Risk Factor 2
+[5] krishna-final-risks.txt, Risk Factor 3
+[6] krishna-draft-risks.txt, Risk Factor 6
+[7] krishna-final-risks.txt, Risk Factor 4
+[8] krishna-draft-risks.txt, Risk Factor 26
+[9] krishna-final-risks.txt, Risk Factor 5
+[10] krishna-draft-risks.txt, Risk Factor 52
+[11] krishna-final-risks.txt, Risk Factor 6
+[12] krishna-draft-risks.txt, Risk Factor 22
+[13] krishna-final-risks.txt, Risk Factor 7
+[14] krishna-draft-risks.txt, Risk Factor 21
+[15] krishna-final-risks.txt, Risk Factor 8
+[16] krishna-draft-risks.txt, Risk Factor 55
+[17] krishna-final-risks.txt, Risk Factor 9
+[18] krishna-draft-risks.txt, Risk Factor 48
+[19] krishna-final-risks.txt, Risk Factor 10
+[20] krishna-draft-risks.txt, Risk Factor 33

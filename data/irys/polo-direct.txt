@@ -1,0 +1,34 @@
+Final risks 1 and 2 are new to the numbered list. None of the final top ten was at least 10 places lower in the draft. The largest move up was the risk concerning property agreements and contractual obligations, from draft No. 9 to final No. 5. [1][2][9]4
+
+Final No.	Risk factor	Draft No.
+1	SFIO, Enforcement Directorate, and CBI inquiries concerning the Rose Valley transaction 1	Not on the draft’s list
+2	Prior SEBI monetary penalty for fraudulent and unfair securities trading practices 2	Not on the draft’s list
+3	Deterioration in brand quality or reputation, including the Polo brand [3]6	1
+4	Revenue dependence on Northeast India [5]8	2
+5	Property agreements and the ability to renew them or meet contractual obligations [9]4	9
+6	Hotel development and construction delays [11]10	3
+7	Revenue dependence on food and beverage offerings [13]12	4
+8	Seasonal and cyclical fluctuations in business results [15]14	5
+9	Reliance on contracted travel agents and intermediaries for room reservations [17]16	6
+10	Ability to respond to changing guest preferences and deliver quality service [19]18	7
+
+References
+
+[1] polo-final-risks.txt, Risk 1
+[2] polo-final-risks.txt, Risk 2
+[3] polo-final-risks.txt, Risk 3
+[4] polo-draft-risks.txt, Risk 1
+[5] polo-final-risks.txt, Risk 4
+[6] polo-draft-risks.txt, Risk 2
+[9] polo-final-risks.txt, Risk 5
+[10] polo-draft-risks.txt, Risk 9
+[11] polo-final-risks.txt, Risk 6
+[12] polo-draft-risks.txt, Risk 3
+[13] polo-final-risks.txt, Risk 7
+[14] polo-draft-risks.txt, Risk 4
+[15] polo-final-risks.txt, Risk 8
+[16] polo-draft-risks.txt, Risk 5
+[17] polo-final-risks.txt, Risk 9
+[18] polo-draft-risks.txt, Risk 6
+[19] polo-final-risks.txt, Risk 10
+[20] polo-draft-risks.txt, Risk 7

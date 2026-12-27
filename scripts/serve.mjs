@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './lib.mjs';
 const base = path.join(ROOT, 'dist');
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain' };
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain' };
 http.createServer((req, res) => {
   let f = path.join(base, decodeURIComponent(new URL(req.url, 'http://x').pathname));
   if (f !== base && !f.startsWith(base + path.sep)) { res.writeHead(403).end(); return; }

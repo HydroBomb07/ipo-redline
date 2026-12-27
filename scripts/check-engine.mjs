@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { rankNew, changedFigures } from './engine.mjs';
 import { riskList, riskMoves } from './risks.mjs';
+import { pageText } from './pdftext.mjs';
 
 const filler = n => Array.from({ length: n }, (_, i) => `Page ${i} of ordinary prospectus text that says nothing in particular.`);
 const risks = list => 'RISK FACTORS An investment in Equity Shares involves a high degree of risk.\n' + list.map((r, i) => `${i + 1}. ${r}`).join('\n');
@@ -29,4 +30,10 @@ const m = riskMoves(draft, final).moves;
 assert.equal(m[0].kind, 'same');
 assert.deepEqual([m[1].kind, m[1].was.rank], ['climbed', 13]);
 assert.equal(m[2].kind, 'new');
+
+// The browser reader must rebuild lines and spaces from positioned pieces of text.
+const piece = (str, x, y, width, hasEOL = false) => ({ str, width, hasEOL, transform: [10, 0, 0, 10, x, y] });
+assert.equal(pageText([piece('1.', 0, 700, 8), piece('We depend', 20, 700, 45), piece('on it.', 68, 700, 25), piece('Next line', 0, 688, 40), piece('.', 40, 688, 3)]),
+  '1. We depend on it.\nNext line.');
+assert.equal(pageText([]), '');
 console.log('Engine tests passed.');

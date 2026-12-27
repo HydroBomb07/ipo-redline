@@ -1,0 +1,39 @@
+The most important changes are the new quarterly loss and whistleblower disclosures, followed by updates that show how concentrated the company’s sales and order book remain. I ranked the changes by their relevance to an ordinary IPO investor, emphasizing profitability, cash flow, and reliance on a few customers or suppliers.
+
+Page numbers below follow the PDF page labels in the supplied extracts. For a new risk, the DRHP column gives the closest comparison where one exists.
+
+Rank	Change and why it matters	DRHP PDF page	RHP PDF page and exact extract
+1	New quarterly loss. The RHP reports a ₹22.70 million loss for the June 2026 quarter after a ₹702.77 million profit for FY2026. The company attributes the loss primarily to lower project execution and revenue while fixed operating costs and finance expenses continued. The DRHP’s comparable discussion showed annual profit growth through FY2025. 1 2	51, closest comparison	51 · “Our Company has experienced loss of ₹ 22.70 million during three months ended June 30, 2026.”
+2	New whistleblower disclosure. The company says it received an anonymous complaint after the DRHP filing, that the complaint was also addressed to SEBI, and that it denied the allegations applicable to the company, its promoters, and its directors. The disclosure adds a risk of further scrutiny or reputational harm. 3	No counterpart	38 · “Post filing of the DRHP, our Company received an anonymous whistleblower complaint on September 26, 2025, which was also addressed, inter alia, to the Securities and Exchange Board of India (“SEBI”) and received by the Book Running Lead Manager to the Offer.”
+3	Government sales fell as a share of revenue, but government orders still dominate. The DRHP reported government customers at just over 66% of FY2025 revenue and 93.92% of the March 2025 order book. The RHP puts the sales share at 27.47% in FY2026 and 13.77% in the June quarter. Government customers still accounted for 93.34% of the June order book, leaving future project execution heavily exposed to public-sector customers. 4 5 6	39–40	22–23 · “As of June 30, 2026, our Order Book amounted to ₹1,535.79 million, of which approximately 93.34% of our Order Book was attributable to Government Customers.”
+4	Sales became more concentrated in the latest quarter. The largest customer accounted for 25.53% of FY2025 revenue in the draft. The RHP shows that share fell to 15.52% in FY2026, then reached 34.85% in the June quarter. The top ten together accounted for 94.35% of quarterly revenue. Losing a major account or seeing it cut orders could materially affect sales. 7 8	34	25 · “with our largest customer contributing 34.85%, 15.52%, 25.53%, and 23.04% of our revenue from operations”
+5	The order book shrank, while dependence on its biggest customer eased. The draft reported ₹1,986.86 million at March 2025, with 59.33% from one customer. By September 2026, the order book was about 30% smaller and the largest customer’s share was down to 33.23%. That reduces single-customer exposure within the backlog while leaving less work on the books. 9 10	36	26 · “As of September 30, 2026, our Order Book was ₹1,400.23 million, of which 33.23% comprised orders from a single major customer.”
+6	Operating cash outflow narrowed sharply, but FY2026 was still negative. The DRHP showed operating cash use of ₹810.74 million in FY2025. The RHP presents FY2025 cash use as ₹802.17 million and adds ₹75.64 million of cash use in FY2026, followed by a modest ₹1.65 million inflow in the June quarter. Cash generation improved substantially, though the full-year business still consumed operating cash. 11 12 13	49–50	30–31 · “We have experienced negative cash flows generated from operating activities in Fiscal 2026, Fiscal 2025 and Fiscal 2024.”
+7	Borrowings rose by about 32%. Outstanding borrowings increased from ₹860.84 million at March 2025 to ₹1,137.18 million at June 2026. The larger debt balance matters alongside the latest quarterly loss and the recent history of operating cash outflows. 14 15	46	47 · “As of June 30, 2026, we had aggregate outstanding borrowings of ₹ 1,137.18 million.”
+8	The latest quarter shows more cash tied up relative to sales. The draft reported 162 receivables turnover days for FY2025. The RHP shows an improvement to 152 days for FY2026, then 321 days on its June-quarter calculation. The quarter uses 91 days and the annual figures use 365, so the quarterly figure is best read alongside the much lower quarterly sales. 16 17	38	39 · “Trade receivables turnover days” — the table lists “321”, “152”, “162”, and “155” for the June quarter and FY2026, FY2025, and FY2024, respectively.
+9	The litigation disclosure now includes a promoter. The draft headline identified the company and one director. The RHP adds a promoter to its description of pending proceedings, widening the governance exposure investors are asked to assess. 18 19	54	31 · “There are outstanding legal proceedings involving our Company, our Promoter and one of our Directors.”
+10	Supplier concentration increased. The largest supplier’s reported share rose from 13.10% in FY2025 to 18.53% in FY2026 and 26.99% in the June quarter. The top ten accounted for 73.58% in the quarter. Supplier delays or price increases can therefore affect a sizable share of the company’s purchasing. 20 21	41	24 · In the “Largest Supplier” row, the June-quarter entries are “92.57” and “26.99%” under purchases and other direct expenses.
+
+References
+
+[1] transline-draft-risks.txt, Risk Factor 24, PDF p. 51.
+[2] transline-final-risks.txt, Risk Factor 33, PDF p. 51.
+[3] transline-final-risks.txt, Risk Factor 16, PDF p. 38.
+[4] transline-draft-risks.txt, Risk Factor 7, PDF p. 39.
+[5] transline-final-risks.txt, Risk Factor 1, PDF p. 22.
+[6] transline-final-risks.txt, Risk Factor 1 government revenue disclosure, PDF p. 22.
+[7] transline-draft-risks.txt, Risk Factor 1, PDF p. 34.
+[8] transline-final-risks.txt, Risk Factor 3, PDF p. 25.
+[9] transline-draft-risks.txt, Risk Factor 2, PDF p. 36.
+[10] transline-final-risks.txt, Risk Factor 4, PDF p. 26.
+[11] transline-draft-risks.txt, Risk Factor 21 cash flow table, PDF p. 50.
+[12] transline-final-risks.txt, Risk Factor 9, PDF p. 30.
+[13] transline-final-risks.txt, Risk Factor 9 cash flow table, PDF p. 31.
+[14] transline-draft-risks.txt, Risk Factor 15, PDF p. 46.
+[15] transline-final-risks.txt, Risk Factor 27, PDF p. 47.
+[16] transline-draft-risks.txt, Risk Factor 5 receivables table, PDF p. 38.
+[17] transline-final-risks.txt, Risk Factor 17 receivables table, PDF p. 39.
+[18] transline-draft-risks.txt, Risk Factor 31, PDF p. 54.
+[19] transline-final-risks.txt, Risk Factor 11, PDF p. 31.
+[20] transline-draft-risks.txt, Risk Factor 9 supplier table, PDF p. 41.
+[21] transline-final-risks.txt, Risk Factor 2 supplier table, PDF p. 24.

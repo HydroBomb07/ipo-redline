@@ -1,0 +1,36 @@
+Only final risk No. 10 meets the threshold. The directors’ lack of prior experience serving on boards of companies listed on recognized stock exchanges moved from draft No. 41 to final No. 10, up 31 places. All ten final risks had counterparts on the draft’s numbered list.
+
+Final (RHP) No.	Risk	Draft (DRHP) No.
+1	Hazardous substances, complex chemical processes, and industrial accidents 1	1 2
+2	Dependence on manufacturing facilities and concentration in Vapi, Gujarat 3	2 4
+3	Reliance on key end-use industries 5	3 6
+4	Reliance on the top 10 customers and lack of long-term contracts with them 7	4 8
+5	Delays and cost overruns for the proposed Vapi greenfield project 9	10 10
+6	Raw material procurement, price volatility, and inventory handling 11	5 12
+7	Reliance on the top 10 suppliers 13	6 14
+8	Dependence on R&D for product development and portfolio expansion 15	7 16
+9	Revenue concentration in the top 10 products 17	8 18
+10	Directors’ lack of prior listed-company board experience 19	41 20
+
+References
+
+[1] supreet-final-risks.txt, Risk 1
+[2] supreet-draft-risks.txt, Risk 1
+[3] supreet-final-risks.txt, Risk 2
+[4] supreet-draft-risks.txt, Risk 2
+[5] supreet-final-risks.txt, Risk 3
+[6] supreet-draft-risks.txt, Risk 3
+[7] supreet-final-risks.txt, Risk 4
+[8] supreet-draft-risks.txt, Risk 4
+[9] supreet-final-risks.txt, Risk 5
+[10] supreet-draft-risks.txt, Risk 10
+[11] supreet-final-risks.txt, Risk 6
+[12] supreet-draft-risks.txt, Risk 5
+[13] supreet-final-risks.txt, Risk 7
+[14] supreet-draft-risks.txt, Risk 6
+[15] supreet-final-risks.txt, Risk 8
+[16] supreet-draft-risks.txt, Risk 7
+[17] supreet-final-risks.txt, Risk 9
+[18] supreet-draft-risks.txt, Risk 8
+[19] supreet-final-risks.txt, Risk 10
+[20] supreet-draft-risks.txt, Risk 41

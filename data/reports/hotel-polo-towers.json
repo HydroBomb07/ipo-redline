@@ -87,13 +87,13 @@
       "line": [
         "Notices from three investigating agencies moved ",
         {
-          "del": "from page 463"
+          "del": "from one sentence inside risk 27"
         },
         {
-          "ins": "to risk number 1, on page 24"
+          "ins": "to risk number 1"
         }
       ],
-      "explain": "The agencies asked about the 2011 sale of a hotel company to the Rose Valley group, which was under investigation. The draft described this in its litigation chapter but did not list it among its risks.",
+      "explain": "The agencies asked about the 2011 sale of a hotel company to the Rose Valley group, which was under investigation. The draft’s risk chapter gave this one general sentence and did not name the group. The details were on page 463, in the litigation chapter.",
       "company": "The company says no allegations or charges have been brought against it or its promoters in these matters, and no proceedings are pending.",
       "companyCheck": [
         [
@@ -107,12 +107,22 @@
           "final",
           25,
           "share purchase cum shareholders agreement dated September 28, 2011"
+        ],
+        [
+          "draft",
+          55,
+          "27. Our Company, Subsidiaries, Directors, Promoters, Key Managerial Personnel, and Senior Management are or may be involved in certain legal proceedings"
+        ],
+        [
+          "draft",
+          463,
+          "Rose Valley Real Estate & Construction Limited"
         ]
       ],
       "draft": {
-        "page": 463,
+        "page": 55,
         "quote": [
-          "The Ministry of Corporate Affairs, vide its notice dated April 26, 2013, ordered an investigation into the affairs of M/s Rose Valley Real Estate & Construction Limited"
+          "Authorities such as the ED, SFIO and the CBI have also sought information from our Company for investigations they are carrying out against third party(s)."
         ]
       },
       "final": {
@@ -177,7 +187,8 @@
       "to": 1,
       "toPage": 24,
       "label": "Notices from the fraud office, the Enforcement Directorate and the CBI",
-      "check": "1. Our Company, certain of our Promoters and a member of our Promoter Group have, in the past, received notices"
+      "check": "1. Our Company, certain of our Promoters and a member of our Promoter Group have, in the past, received notices",
+      "draftNote": "in the draft, one sentence inside No. 27"
     },
     {
       "to": 2,

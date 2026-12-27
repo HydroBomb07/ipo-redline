@@ -1,0 +1,37 @@
+The biggest changes are the suspension of rice exports to China, the decision to proceed without anchor investors, and the return to negative operating cash flow in the June 2026 quarter. I ranked the changes by their effect on earnings, liquidity, the reliability of reported figures, and the risk of buying at the offer price.
+
+The page numbers below follow the PDF page labels in the supplied extracts. The RHP presents fiscal 2026 and the June 2026 quarter on a consolidated basis, while fiscal 2025 and fiscal 2024 are standalone. The RHP cautions that those figures may not be comparable. 1
+
+#	Change and why it matters	DRHP PDF page	RHP PDF page and exact quote
+1	China suspended the company’s rice export registration. The draft attributed the earlier drop in China sales to Indian export restrictions. The final discloses that Chinese customs rejected consignments and suspended the company’s registration in March 2026. China accounted for 16.59% of fiscal 2026 operating revenue, and sales returns pushed China revenue below zero in the June quarter. The RHP expressly warns investors to read the fiscal 2026 offer valuation figures in this context.	41 2	33–34, quote on 34. “Until the suspension is revoked, we will not be able to export rice to China, and there can be no assurance as to when, or whether, it will be revoked.” 3
+2	No anchor investors and a 1% cap on institutional allocation. The draft offer table contemplated an anchor portion with allocations left open. The RHP eliminates it and caps qualified institutional buyers (QIBs) at 1% of the net offer. Retail investors lose the institutional bidding signal and the anchor lock-in that would have limited some early selling.	82, offer table 4	37. “Since the Offer has no Anchor Investor Portion and minimal QIB participation, investors will not have the benefit of institutional participation, institutional due diligence or the anchor lock-in.” 5
+3	Operating cash flow turned negative again. The draft showed a ₹15,534.22 lakh operating cash outflow in fiscal 2025. The RHP adds a ₹8,868.17 lakh inflow for fiscal 2026 and a ₹6,980.97 lakh outflow in the following June quarter. The quarter also recorded ₹8,774.84 lakh of net financing inflows, which matters for assessing how much cash the business generates on its own.	59 6	42. “We have sustained negative cash flow used in operating activities for the Period ended June 30, 2026 and Fiscal 2025.” 7
+4	Reported profit fell while revenue was nearly flat. The draft ended with the fiscal 2025 recovery and profit after tax of ₹4,276.11 lakh. The RHP adds fiscal 2026 results showing reported profit down about 24%, against a revenue decline of about 1%, subject to the change in reporting basis.	42 8	35. “In Fiscal 2026, our revenue from operations and profit after tax were ₹1,34,614.73 lakhs and ₹3,235.11 lakhs, respectively.” 9
+5	The largest customer accounted for one-third of fiscal 2026 revenue. The draft reported 12.72% for the largest customer in fiscal 2025. The RHP shows 33.14% in fiscal 2026 and 13.99% in the June quarter. The top 10 still accounted for 76.87% of June-quarter revenue, leaving sales exposed to purchasing decisions by a small group.	46 10	40. “For the period ended June 30, 2026 our top 10 customers contributed 76.87% of our revenue from operations, while our top 5 customers accounted for 54.96%, and our largest customer alone contributed 13.99%.” 11
+6	Working-capital needs and short-term bank borrowings increased by June. The draft showed a fiscal 2025 working-capital requirement of ₹31,057.39 lakh. The RHP reports ₹36,526.12 lakh at June 30, 2026, funded in part by ₹20,940.50 lakh of short-term bank borrowings, up from ₹12,248.07 lakh at fiscal 2026 year-end. That makes access to bank funding material to day-to-day operations.	56 12	53. “As we pursue our growth plan, we may be required to raise additional funds by incurring further indebtedness or issuing additional equity to meet our working capital requirements in the future.” 13
+7	The RHP identifies specific audit and reporting issues. The draft had a general internal-controls warning. The RHP adds a dedicated auditor-observations risk, including discrepancies between fiscal 2026 bank submissions and the books. The RHP describes the fiscal 2026 differences as immaterial and says management started corrective measures.	65, general controls risk 14	57. “For Fiscal 2026, certain discrepancies were observed between the quarterly returns or statements submitted by the Company to its banks and the corresponding figures as per the books of accounts.” 15
+8	The Gujarat facility opened, but Nagpur remains critical. The draft described Kachchh as a proposal and said there was no backup plant. The RHP says Kachchh began commercial operations in fiscal 2026, but its ability to keep production going during a Nagpur disruption remains uncertain.	44 16	38. “Although we have established the Kachchh Facility, it is at an initial stage of operations and its operations are being scaled up. As a result, it may not be able to substitute for the operations of our Nagpur Facility in the event of any disruption.” 17
+9	A new Singapore subsidiary changes the reporting perimeter. The RHP adds a dedicated risk for Greta Food Industry Pte Limited, incorporated in November 2025. It reported ₹45,914.49 lakh of subsidiary revenue through March 2026 and ₹14,355.09 lakh in the June quarter. Those are subsidiary figures, and the short operating history limits what investors can infer about future performance.	No counterpart in the draft risk chapter	68. “We have recently incorporated a wholly owned subsidiary in Singapore, Greta Food Industry Pte Limited, which has a limited operating history.” 18
+10	Reported contingent liabilities fell, but a bank deposit remains subject to a lien. The amount dropped from ₹449.44 lakh at March 2025 to ₹240.24 lakh at June 2026. The RHP identifies the remaining exposure as a dispute with Union Bank of India and says the matter is still before the court.	58 19	37. “In relation to the dispute, a Fixed Deposit (FD) amounting to ₹240.24 Lakhs has been placed with a lien in favour of UBI.” 20
+References
+
+[1] RHP risk chapter, Risk factor 1, financial information note
+[2] DRHP risk chapter, Risk factor 1, international market demand
+[3] RHP risk chapter, Risk factor 1, China export suspension
+[4] DRHP, The Offer
+[5] RHP risk chapter, Risk factor 5
+[6] DRHP risk chapter, Risk factor 23
+[7] RHP risk chapter, Risk factor 11
+[8] DRHP risk chapter, Risk factor 1, regulatory and policy risks
+[9] RHP risk chapter, Risk factor 1, regulatory and policy risks
+[10] DRHP risk chapter, Risk factor 6
+[11] RHP risk chapter, Risk factor 8
+[12] DRHP risk chapter, Risk factor 18
+[13] RHP risk chapter, Risk factor 23
+[14] DRHP risk chapter, Risk factor 35
+[15] RHP risk chapter, Risk factor 30
+[16] DRHP risk chapter, Risk factor 4
+[17] RHP risk chapter, Risk factor 6
+[18] RHP risk chapter, Risk factor 52
+[19] DRHP risk chapter, Risk factor 21
+[20] RHP risk chapter, Risk factor 4

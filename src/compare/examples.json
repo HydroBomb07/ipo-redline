@@ -1,0 +1,825 @@
+{
+ "oswal": {
+  "company": "Oswal Cables",
+  "result": {
+   "draftCount": 79,
+   "finalCount": 82,
+   "moves": [
+    {
+     "rank": 1,
+     "page": 34,
+     "heading": "Though we served over 100 customers during the six months period ended September 30, 2026 and in the preceding three Fiscals, over 57% of our operating revenue came from our top ten customers in the said period.",
+     "match": 1,
+     "was": {
+      "rank": 1,
+      "page": 38
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 2,
+     "page": 35,
+     "heading": "While we supply to varied end-user industries, over 80% of our revenue was from energy transmission and distribution industry during the six months period ended September 30, 2026 and during the preceding three Fiscals.",
+     "match": 0.93,
+     "was": {
+      "rank": 2,
+      "page": 39
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 3,
+     "page": 36,
+     "heading": "While our operations are spread across three Units, we are significantly dependent upon our Jaipur Unit - I, which exposes our operations to potential risks arising from local and regional factors.",
+     "match": 1,
+     "was": {
+      "rank": 8,
+      "page": 42
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 4,
+     "page": 36,
+     "heading": "Our Company has experienced negative cash flow from operating activities in Fiscal 2026.",
+     "match": 1,
+     "was": {
+      "rank": 15,
+      "page": 47
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 5,
+     "page": 37,
+     "heading": "While we cater to reputed customers our Company has faced challenges in collection of some trade receivables in the past.",
+     "match": 0.45,
+     "was": {
+      "rank": 19,
+      "page": 48
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 6,
+     "page": 37,
+     "heading": "We do not own certain premises used by our Company, any termination of such lease may adversely impact our operations and, consequently, our business.",
+     "match": 1,
+     "was": {
+      "rank": 20,
+      "page": 49
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 7,
+     "page": 38,
+     "heading": "While we sourced our raw materials from over 131 suppliers in six months period ended September 30, 2026 and in the last 3 fiscals, about 68.19% - 84.79% of our raw materials were procured from top 10 suppliers and about 60.12% - 89.54% of our raw material was",
+     "match": 1,
+     "was": {
+      "rank": 5,
+      "page": 41
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 8,
+     "page": 39,
+     "heading": "Given the critical application of our products, our Company and our products have been approved and enlisted by 50+ customers.",
+     "match": 1,
+     "was": {
+      "rank": 3,
+      "page": 40
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 9,
+     "page": 40,
+     "heading": "Our Statutory Auditors have included certain emphasis of matter in the audit reports for the six months period ended September 30,2026 and Fiscals 2026, 2025 and 2024.",
+     "match": 1,
+     "was": {
+      "rank": 14,
+      "page": 46
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 10,
+     "page": 41,
+     "heading": "We intend to utilise a portion of the Net Proceeds towards funding the Proposed Project and we cannot assure that we will be able to derive the desired benefits from the proposed object.",
+     "match": 1,
+     "was": {
+      "rank": 23,
+      "page": 51
+     },
+     "kind": "climbed"
+    }
+   ]
+  }
+ },
+ "shriram": {
+  "company": "Shriram Food Industry",
+  "result": {
+   "draftCount": 79,
+   "finalCount": 82,
+   "moves": [
+    {
+     "rank": 1,
+     "page": 31,
+     "heading": "Our business operations are significantly dependent on the export sales of rice, wherein we majorly procure processed rice from third-party processors and sell it directly to our international customers.",
+     "match": 1,
+     "was": {
+      "rank": 1,
+      "page": 39
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 2,
+     "page": 35,
+     "heading": "Our revenues are significantly dependent on a limited number of rice categories, exposing us to product concentration risks and regulatory volatility, which may adversely affect our business, financial condition, and results of operations.",
+     "match": 1,
+     "was": {
+      "rank": 2,
+      "page": 42
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 3,
+     "page": 36,
+     "heading": "Our manufacturing business is dependent on the availability and pricing of paddy / raw rice as a key raw material and any fluctuations in supply or cost, and the working capital required to procure and store the same, may adversely affect our manufacturing ope",
+     "match": 1,
+     "was": {
+      "rank": 3,
+      "page": 43
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 4,
+     "page": 37,
+     "heading": "We have contingent liabilities, and our financial condition could be adversely affected if any of these contingent liabilities materializes.",
+     "match": 1,
+     "was": {
+      "rank": 21,
+      "page": 58
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 5,
+     "page": 37,
+     "heading": "The Offer does not have an Anchor Investor Portion and not more than 1% of the Net Offer is available for allocation to QIBs.",
+     "match": 0.25,
+     "was": null,
+     "kind": "new"
+    },
+    {
+     "rank": 6,
+     "page": 37,
+     "heading": "Any slowdown or shutdown of our manufacturing operations at our Manufacturing Facilities, particularly our Nagpur Facility, could have an adverse effect on our business, financial condition and results of operations. 31 As of the date of this Red Herring Prosp",
+     "match": 1,
+     "was": {
+      "rank": 4,
+      "page": 44
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 7,
+     "page": 38,
+     "heading": "We rely on a network of procurement agents and brokers for sourcing raw materials and processed rice, and any disruption in such arrangements or inability to procure desired quality or quantity on commercially favourable terms may adversely affect our business",
+     "match": 1,
+     "was": {
+      "rank": 5,
+      "page": 45
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 8,
+     "page": 40,
+     "heading": "We are significantly dependent on a limited number of customers for a substantial portion of our revenue, which exposes our business to concentration risk.",
+     "match": 1,
+     "was": {
+      "rank": 6,
+      "page": 46
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 9,
+     "page": 41,
+     "heading": "Exchange rate fluctuations may adversely affect our results of operations as our sales outside India and a portion of our expenditures are denominated in foreign currencies.",
+     "match": 1,
+     "was": {
+      "rank": 7,
+      "page": 47
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 10,
+     "page": 42,
+     "heading": "Our association with the Greta Group may expose us to risks arising from group-level business decisions, strategic priorities, or reputational issues, which could adversely affect our business, operations, and stakeholders’ perception.",
+     "match": 1,
+     "was": {
+      "rank": 8,
+      "page": 47
+     },
+     "kind": "same"
+    }
+   ]
+  }
+ },
+ "transline": {
+  "company": "Transline Technologies",
+  "result": {
+   "draftCount": 72,
+   "finalCount": 76,
+   "moves": [
+    {
+     "rank": 1,
+     "page": 22,
+     "heading": "We are significantly dependent on contracts with government customers, including Government of India (“GoI”) agencies, state government departments, urban local bodies, and public sector undertakings contributing 13.77%, 27.47%, 66.03% and 64.31% in the three-",
+     "match": 0.94,
+     "was": {
+      "rank": 7,
+      "page": 39
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 2,
+     "page": 23,
+     "heading": "Our business and profitability are substantially dependent on the availability and cost of services, software, equipment, components and other materials and we are dependent on third party suppliers for meeting the majority of these requirements.",
+     "match": 1,
+     "was": {
+      "rank": 9,
+      "page": 41
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 3,
+     "page": 25,
+     "heading": "We derive a significant portion of our revenue from operations from our top 10 customers, with our largest customer contributing 34.85%, 15.52%, 25.53%, and 23.04% of our revenue from operations in the three month period ended June 30, 2026, Fiscal 2026, Fisca",
+     "match": 1,
+     "was": {
+      "rank": 1,
+      "page": 34
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 4,
+     "page": 26,
+     "heading": "Our business is dependent on the timely execution of our Order Book which stood at ₹1,400.23 million as of September 30, 2026, which may be subject to delays, modifications, cancellations or payment defaults.",
+     "match": 0.92,
+     "was": {
+      "rank": 2,
+      "page": 36
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 5,
+     "page": 27,
+     "heading": "We are significantly dependent on our video surveillance, biometrics solutions and IT Infra business which constituted 81.52%, 77.34%, 80.36%, and 77.71% of our revenue from operations in the three-month period June 30, 2026, Fiscal 2026, Fiscal 2025 and Fisca",
+     "match": 1,
+     "was": {
+      "rank": 3,
+      "page": 36
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 6,
+     "page": 28,
+     "heading": "Our Business is working capital intensive and may require additional financing to meet those requirements, which could have an adverse effect on our business, results of operations, cash flows and financial condition.",
+     "match": 1,
+     "was": {
+      "rank": 4,
+      "page": 37
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 7,
+     "page": 29,
+     "heading": "We could incur losses under our project contracts and services contracts with our customers or be subjected to disputes or contractual penalties as a result of cost overruns, delays in delivery or failures to meet contract specifications or delivery schedules,",
+     "match": 1,
+     "was": {
+      "rank": 14,
+      "page": 45
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 8,
+     "page": 30,
+     "heading": "Our inability to fully pass on escalation in costs to customers and manage unbilled revenue may impact our business, revenue from operations, and financial condition.",
+     "match": 1,
+     "was": {
+      "rank": 18,
+      "page": 47
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 9,
+     "page": 30,
+     "heading": "We have experienced negative cash flows generated from operating activities in Fiscal 2026, Fiscal 2025 and Fiscal 2024.",
+     "match": 1,
+     "was": {
+      "rank": 21,
+      "page": 49
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 10,
+     "page": 31,
+     "heading": "We may experience software defects, integration failures or operational errors, which could disrupt our services, result in client dissatisfaction and expose us to liability, thereby adversely affecting our business, results of operations, cash flows and finan",
+     "match": 1,
+     "was": {
+      "rank": 26,
+      "page": 52
+     },
+     "kind": "climbed"
+    }
+   ]
+  }
+ },
+ "krishna": {
+  "company": "Krishna Buildspace",
+  "result": {
+   "draftCount": 92,
+   "finalCount": 93,
+   "moves": [
+    {
+     "rank": 1,
+     "page": 33,
+     "heading": "Majority of our projects have been awarded through competitive bidding process.",
+     "match": 1,
+     "was": {
+      "rank": 1,
+      "page": 49
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 2,
+     "page": 35,
+     "heading": "Our business is primarily dependent on tenders from public sector undertakings (“PSUs”), which account for approximately 23.95%, 51.49%, 73.17%, and 66.22% of our Revenue from Operations for the six months period ended September 30, 2026 and Fiscals 2026, 2025",
+     "match": 1,
+     "was": {
+      "rank": 2,
+      "page": 51
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 3,
+     "page": 36,
+     "heading": "We are subject to proceedings initiated by the State of Gujarat, through its Road & Building divisions at Navsari in relation to a show cause notice and a subsequent order placing our ‘AA’ class contractor registration for road and building works with the Exec",
+     "match": 1,
+     "was": {
+      "rank": 6,
+      "page": 55
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 4,
+     "page": 37,
+     "heading": "We have experienced negative net cash flow from operating and investing activities in the past years and may continue to do so in future, which could have a material adverse effect on our business, prospects, financial condition, cash flows and results of oper",
+     "match": 1,
+     "was": {
+      "rank": 26,
+      "page": 72
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 5,
+     "page": 37,
+     "heading": "We have not yet placed orders in relation to the capital expenditure to be incurred which we intend to fund through our Net Proceeds.",
+     "match": 1,
+     "was": {
+      "rank": 52,
+      "page": 88
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 6,
+     "page": 38,
+     "heading": "There are outstanding legal proceedings involving our Company and Promoters.",
+     "match": 1,
+     "was": {
+      "rank": 22,
+      "page": 70
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 7,
+     "page": 39,
+     "heading": "Our Statutory Auditors have included emphasis of matters and reporting in their examination report on the Restated Consolidated Financial Information.",
+     "match": 1,
+     "was": {
+      "rank": 21,
+      "page": 69
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 8,
+     "page": 44,
+     "heading": "The objects of the Fresh Issue toward funding the working capital requirements of our Company is based on certain assumptions and estimates.",
+     "match": 1,
+     "was": {
+      "rank": 55,
+      "page": 89
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 9,
+     "page": 44,
+     "heading": "Our business and profitability are substantially dependent on the demand for construction services, changes in budgetary allocation and the requirements for construction projects in the infrastructure and non- infrastructure sectors across India.",
+     "match": 1,
+     "was": {
+      "rank": 48,
+      "page": 86
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 10,
+     "page": 45,
+     "heading": "There are certain defaults/ delay in payment of statutory dues by us.",
+     "match": 1,
+     "was": {
+      "rank": 33,
+      "page": 77
+     },
+     "kind": "climbed"
+    }
+   ]
+  }
+ },
+ "supreet": {
+  "company": "Supreet Chemicals",
+  "result": {
+   "draftCount": 74,
+   "finalCount": 75,
+   "moves": [
+    {
+     "rank": 1,
+     "page": 22,
+     "heading": "Our operations involve certain inherent risks arising from the use, storage, and transportation of hazardous substances, and engagement in complex chemistries and multi-step unit operations and processes, which may expose us to the risk of industrial accidents",
+     "match": 1,
+     "was": {
+      "rank": 1,
+      "page": 32
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 2,
+     "page": 22,
+     "heading": "Our business is dependent on our Manufacturing Facilities for our operations, all of which including our warehouses and our Proposed Greenfield Project are located in Vapi, Gujarat.",
+     "match": 1,
+     "was": {
+      "rank": 2,
+      "page": 32
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 3,
+     "page": 23,
+     "heading": "We are reliant on certain end use industries including textiles, pharmaceuticals, performance chemicals, personal care and agro-chemicals which collectively contributed to 65.30%, 73.86%, 71.87% and 64.80% of our Revenue from Operations for the three months pe",
+     "match": 1,
+     "was": {
+      "rank": 3,
+      "page": 33
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 4,
+     "page": 24,
+     "heading": "Our top 10 customers contributed to a significant portion of our Revenue from Operations and 45.29%, 55.53%, 56.25% and 54.06% of our Revenue from Operations in the three months period ended June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024 was derived f",
+     "match": 1,
+     "was": {
+      "rank": 4,
+      "page": 34
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 5,
+     "page": 25,
+     "heading": "Our proposed expansion plans which involve setting up of a new greenfield manufacturing facility in Vapi, Gujarat (“Proposed Greenfield Project”) is subject to the risk of unanticipated delays in implementation and cost overruns.",
+     "match": 1,
+     "was": {
+      "rank": 10,
+      "page": 39
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 6,
+     "page": 26,
+     "heading": "Our business and operations are reliant on the timely and sufficient procurement of key raw materials.",
+     "match": 1,
+     "was": {
+      "rank": 5,
+      "page": 35
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 7,
+     "page": 27,
+     "heading": "Our top 10 suppliers contributed to a significant portion of our Raw Material Cost and 46.91%, 59.35%, 64.79% and 49.43% of our Raw Material Cost in the three months period ended June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024 was derived from our top ",
+     "match": 1,
+     "was": {
+      "rank": 6,
+      "page": 36
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 8,
+     "page": 28,
+     "heading": "Our R&D efforts are critical for product development and portfolio expansion which is crucial for our competitiveness and future growth, and any failure to advance these efforts in a timely and cost-effective manner could adversely affect our business, financi",
+     "match": 1,
+     "was": {
+      "rank": 7,
+      "page": 37
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 9,
+     "page": 29,
+     "heading": "We derive a significant portion of our Revenue from Operations from our top 10 products and our top 10 products contributed to 60.32%, 53.27%, 52.73% and 42.81% of our Revenue from Operations in the three months period ended June 30, 2026, Fiscal 2026, Fiscal ",
+     "match": 1,
+     "was": {
+      "rank": 8,
+      "page": 37
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 10,
+     "page": 30,
+     "heading": "Our Directors on our Board do not have prior experience of directorship in any of companies listed on recognized stock exchanges, therefore, they will be able to provide only limited guidance in relation to the affairs of our Company from a listing perspective",
+     "match": 1,
+     "was": {
+      "rank": 41,
+      "page": 54
+     },
+     "kind": "climbed"
+    }
+   ]
+  }
+ },
+ "polo": {
+  "company": "Hotel Polo Towers",
+  "result": {
+   "draftCount": 82,
+   "finalCount": 84,
+   "moves": [
+    {
+     "rank": 1,
+     "page": 24,
+     "heading": "Our Company, certain of our Promoters and a member of our Promoter Group have, in the past, received notices and/or summons from the Serious Fraud Investigation Office of the Ministry of Corporate Affairs; certain of our Promoters have been summoned by the Enf",
+     "match": 0.38,
+     "was": null,
+     "kind": "new"
+    },
+    {
+     "rank": 2,
+     "page": 26,
+     "heading": "The Securities and Exchange Board of India has, in the past, passed an adjudication order against our Company imposing a monetary penalty for violation of the SEBI (Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market) Regulations",
+     "match": 0.17,
+     "was": null,
+     "kind": "new"
+    },
+    {
+     "rank": 3,
+     "page": 26,
+     "heading": "Any deterioration in the quality or reputation of our brands, including the “Polo” brand, could have an adverse effect on our business, financial condition and results of operations.",
+     "match": 1,
+     "was": {
+      "rank": 1,
+      "page": 39
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 4,
+     "page": 27,
+     "heading": "A significant portion of our revenue from operations is derived from our operations in Northeast India.",
+     "match": 1,
+     "was": {
+      "rank": 2,
+      "page": 40
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 5,
+     "page": 28,
+     "heading": "Our operational hotels, cafés, offices and other premises, as well as our properties under development, are located on land and premises held under lease, license, concession, development or operation and maintenance agreements.",
+     "match": 1,
+     "was": {
+      "rank": 9,
+      "page": 45
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 6,
+     "page": 29,
+     "heading": "We are exposed to risks associated with the development of hotel properties.",
+     "match": 1,
+     "was": {
+      "rank": 3,
+      "page": 41
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 7,
+     "page": 30,
+     "heading": "We derive a significant portion of our revenue from our food and beverages (“F&B”) offerings, which are dependent on both hotel guests and non-resident patrons.",
+     "match": 1,
+     "was": {
+      "rank": 4,
+      "page": 42
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 8,
+     "page": 31,
+     "heading": "Our business is subject to seasonal and cyclical variations that could result in fluctuations in our results of operations, financial condition and cash flows.",
+     "match": 1,
+     "was": {
+      "rank": 5,
+      "page": 43
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 9,
+     "page": 32,
+     "heading": "A portion of our room reservations originate from contracted travel agents and intermediaries.",
+     "match": 1,
+     "was": {
+      "rank": 6,
+      "page": 43
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 10,
+     "page": 33,
+     "heading": "The success of our business is dependent on our ability to anticipate and respond to guest requirements.",
+     "match": 1,
+     "was": {
+      "rank": 7,
+      "page": 44
+     },
+     "kind": "same"
+    }
+   ]
+  },
+  "note": "The draft did mention what is now No. 1, in one general sentence inside its No. 27."
+ },
+ "appl": {
+  "company": "APPL Containers",
+  "result": {
+   "draftCount": 75,
+   "finalCount": 75,
+   "moves": [
+    {
+     "rank": 1,
+     "page": 31,
+     "heading": "Our business largely depends upon our top ten customer which contributed to ₹ 2,485.92 lakhs, ₹ 8,213.73 lakhs, ₹ 30,037.46 lakhs and ₹ 21,998.67 lakhs constituting 90.39%, 69.87%, 92.19% and 90.18% of our overall revenue from operations for the three months p",
+     "match": 0.22,
+     "was": null,
+     "kind": "new"
+    },
+    {
+     "rank": 2,
+     "page": 33,
+     "heading": "We depend on a certain limited set of suppliers for the supply of raw materials.",
+     "match": 1,
+     "was": {
+      "rank": 2,
+      "page": 44
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 3,
+     "page": 35,
+     "heading": "Our Subsidiary had undertaken container manufacturing and trading activities which were ultra vires to the objects mentioned in the MOA of our Subsidiary and for which the Registrar of Companies has imposed penalties on our Subsidiary and its directors.",
+     "match": 0.75,
+     "was": {
+      "rank": 8,
+      "page": 48
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 4,
+     "page": 35,
+     "heading": "Under-utilization of our manufacturing capacities and an inability to effectively utilize our expanded manufacturing capacities could have an adverse effect on our business, future prospects and future financial performance. 32 Ability to maintain our profitab",
+     "match": 1,
+     "was": {
+      "rank": 3,
+      "page": 45
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 5,
+     "page": 36,
+     "heading": "Our manufacturing facility and a significant portion of our revenue are currently concentrated in the state of Gujarat at Bhavnagar.",
+     "match": 1,
+     "was": {
+      "rank": 5,
+      "page": 47
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 6,
+     "page": 38,
+     "heading": "Our current order book may not necessarily translate into future income in its entirety or could be delayed.",
+     "match": 1,
+     "was": {
+      "rank": 33,
+      "page": 63
+     },
+     "kind": "climbed"
+    },
+    {
+     "rank": 7,
+     "page": 39,
+     "heading": "We operate in a working capital-intensive business, and our ability to sustain optimal working capital levels is critical to our operations.",
+     "match": 1,
+     "was": {
+      "rank": 4,
+      "page": 46
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 8,
+     "page": 41,
+     "heading": "We had undertaken manufacturing of containers on a job-work basis for our Subsidiary in the past and compensated our Subsidiary on account of liquidated damages levied by its customer for delays in execution of an order, and we may be subject to similar risks ",
+     "match": 1,
+     "was": {
+      "rank": 6,
+      "page": 48
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 9,
+     "page": 41,
+     "heading": "We are entitled to certain export incentives for a specified period of time.",
+     "match": 1,
+     "was": {
+      "rank": 7,
+      "page": 48
+     },
+     "kind": "same"
+    },
+    {
+     "rank": 10,
+     "page": 41,
+     "heading": "Our financing arrangements contain certain restrictive covenants.",
+     "match": 1,
+     "was": {
+      "rank": 40,
+      "page": 66
+     },
+     "kind": "climbed"
+    }
+   ]
+  },
+  "note": "We read both pages for No. 1. It was reworded, not new."
+ }
+}

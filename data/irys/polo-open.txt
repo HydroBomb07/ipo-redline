@@ -1,0 +1,38 @@
+The two biggest changes are the RHP’s detailed disclosure of the Rose Valley inquiries, including bank-account restrictions, and its new standalone disclosure of a past SEBI finding against the company. The largest quantified change is in contingent liabilities, which rose from ₹142.27 million to ₹335.33 million. [1][2][3][4]5
+
+I ranked the changes by their likely relevance to an ordinary shareholder, weighing governance, potential cash outflows, and exposure to operating setbacks. Page numbers below follow the PDF page labels in the supplied extracts. Where the draft chapter has no corresponding passage, I say so.
+
+Rank	Change and why it matters	DRHP PDF page	RHP PDF page and final quote
+1	Rose Valley inquiries and frozen accounts. The draft said that the ED, SFIO, and CBI had sought information in third-party investigations. The RHP identifies the transaction, describes restrictions on company and personal bank accounts, and says the challenge to the freeze is pending. It also says no allegations or charges had been brought against the company, its promoters, or the promoter-group member in these matters as of the RHP date. [1][2]6	55	24–25. “In connection with the aforesaid restriction on bank accounts imposed in June 2020, our Individual Promoters and the PG Member along with the Company, filed an application in 2021 before the Adjudicating Authority under the PMLA, against the Special Director and the Assistant Director, Directorate of Enforcement (Eastern Region), inter alia, challenging the freezing of such bank accounts, which is currently pending.” 2
+2	Past SEBI finding and late payment. The RHP adds a standalone risk factor disclosing that SEBI found the company had executed reversal trades that created artificial volume. The company paid the ₹0.50 million penalty after the deadline and subsequently paid interest. The finding and late payment matter for assessing compliance. [3]7	No counterpart in the draft chapter	26. “SEBI found that our Company had executed 34 reversal trades in 13 stock option contracts on BSE between March 16, 2015 and March 31, 2015, which created artificial trading volumes.” 3
+3	Contingent liabilities more than doubled. The reported total rose from ₹142.27 million at March 31, 2025 to ₹335.33 million at June 30, 2026. A ₹175.74 million claim against a subsidiary accounts for most of the increase. The RHP links it to alleged dues concerning the Floatel hotel premises in Kolkata. [4]5	65–66	38–39. The table on p. 39 lists “Claims against subsidiary under group** 175.74” and “Total 335.33,” in ₹ million. 5
+4	Borrowings rose about 36%. Consolidated borrowings increased from ₹575.22 million at August 31, 2025 to ₹783.39 million at August 31, 2026. Almost all of the latest balance was secured, making debt service and the assets pledged to lenders more consequential for shareholders. [8]9	57	49. “As at August 31, 2026, we had total borrowings of ₹ 783.39 million, on a consolidated basis, out of which ₹766.59 million are secured borrowings and ₹16.80 million are unsecured borrowings.” 9
+5	More revenue came from Northeast India. The draft reported 67.34% for FY2025. The RHP adds 73.04% for FY2026 and 80.26% for the three months ended June 30, 2026. The quarterly figure shows how concentrated revenue was in that period. Travel disruptions or weaker demand in the region could affect much of the business at once. [10]11	40	27. The row “Revenue from sale of services and products in Northeast India” reports “312.14 80.26% 958.71 73.04% 794.51 67.34% 629.66 70.01%.” 11
+6	Less IPO money is earmarked for debt repayment. The combined allocation for company and HPT Orchid Resort borrowings fell from ₹512.90 million to ₹414.00 million, a reduction of ₹98.90 million, while reported borrowings increased. [8][9][12]13	60	35. “We intend to utilise ₹293.00 million and ₹121.00 million, towards the repayment, and/or prepayment, in full or in part, of certain outstanding borrowings availed by our Company and for investment in our Subsidiary, HPT Orchid Resort, respectively, for the purposes of repayment and/or prepayment, in part or full, of certain outstanding borrowings availed by such Subsidiary.” 13
+7	Lease expiry led to a hotel closure. The draft described expired leases and pending renewals at the Tura hotel and two cafés. The RHP says the cafés renewed in June 2026 and the Tura hotel stopped operating in February 2026. Tura shows how a lease expiry can take a property out of the operating portfolio. [14]15	45	28. “Further, operations at Hotel Polo Orchid, Tura, Meghalaya were discontinued with effect from February 18, 2026, following the expiry of the lease agreement.” 15
+8	Credit outlook turned negative before a subsequent upgrade. The draft showed a long-term rating of IND BBB+/Stable. The RHP says it moved to IND BBB+/Negative in September 2026 because the rating agency had not received the required information, then improved to IND A/Stable in October, with an IND A1 short-term rating. Both the improved rating and the earlier reporting lapse matter when assessing access to financing. [16]17	68	59. “Subsequently, on October 21, 2026, India Ratings and Research upgraded our credit ratings to IND A/Stable for long-term loans and IND A1 for short-term loans.” 17
+9	The RHP expressly flags the lack of independent appraisal of IPO funding plans. The draft warned that funding needs and deployment could change. The RHP makes the absence of independent appraisal a standalone risk. Investors are relying on the company’s estimates for how much the projects will cost and how the money will be used. [18]19	59–60	36. “Our funding requirements and the proposed deployment of Net Proceeds have not been independently appraised, and any variation in the utilisation of the Net Proceeds will be subject to certain compliance requirements.” 19
+10	Promoter-group disclosures may be incomplete. The RHP adds a standalone risk explaining that two immediate relatives of a promoter declined to cooperate, SEBI declined an exemption from identifying them, and the company relied on public information. That limits what investors can verify about those individuals and entities in which they may have interests. 20	No counterpart in the draft chapter	43. “Certain immediate relatives of one of our Promoters have refused to provide information, confirmations and undertakings in relation to their identification as members of our Promoter Group.” 20
+
+References
+
+[1] polo-draft-risks.txt, risk factor 27, PDF p. 55
+[2] polo-final-risks.txt, risk factor 1, PDF p. 25
+[3] polo-final-risks.txt, risk factor 2, PDF p. 26
+[4] polo-draft-risks.txt, risk factor 45, PDF p. 66
+[5] polo-final-risks.txt, risk factor 18, PDF p. 39
+[6] polo-final-risks.txt, risk factor 1, PDF p. 25
+[7] polo-final-risks.txt, risk factor 2, PDF p. 26
+[8] polo-draft-risks.txt, risk factor 31, PDF p. 57
+[9] polo-final-risks.txt, risk factor 39, PDF p. 49
+[10] polo-draft-risks.txt, risk factor 2, PDF p. 40
+[11] polo-final-risks.txt, risk factor 4, PDF p. 27
+[12] polo-draft-risks.txt, risk factor 34, PDF p. 60
+[13] polo-final-risks.txt, risk factor 14, PDF p. 35
+[14] polo-draft-risks.txt, risk factor 9, PDF p. 45
+[15] polo-final-risks.txt, risk factor 5, PDF p. 28
+[16] polo-draft-risks.txt, risk factor 52, PDF p. 68
+[17] polo-final-risks.txt, risk factor 56, PDF p. 59
+[18] polo-draft-risks.txt, risk factor 33, PDF p. 60
+[19] polo-final-risks.txt, risk factor 15, PDF p. 36
+[20] polo-final-risks.txt, risk factor 26, PDF p. 43

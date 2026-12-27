@@ -8,18 +8,22 @@ It is for ordinary investors who will not read two 500-page documents. It is not
 
 **Main finding:** a prospectus must list its risks with the most important first. In all seven IPOs we compared, at least one of the final's top 10 risks was new to the list or had climbed 10 places or more since the draft. [See every row and page number](data/risk-ranking.md).
 
+**Compare your own two PDFs:** https://hydrobomb07.github.io/ipo-redline/compare/. The files are read in your browser and are never uploaded.
+
+**If you use AI to read a prospectus, ask about the order.** We asked Irys for the most important changes, and it pointed out 4 of 21 moved risks. When we asked where each risk ranked in the draft, it found all 21. [See the test and every answer](data/irys-test.md).
+
 ## Run the site yourself
 
-Needs Node 20 or later. There are no packages to install.
+Needs Node 20 or later. There are no packages to install. The compare page includes a copy of Mozilla's pdf.js.
 
 ```
 npm run build      # makes the site in dist/
 npm run preview    # opens it at http://localhost:4321
 ```
 
-## Compare any two prospectuses
+## Get the full reading list
 
-Also needs `pdftotext`, which is part of Poppler.
+The web page compares the two lists of risks. This command also finds new passages and changed figures. It needs `pdftotext`, which is part of Poppler.
 
 ```
 npm run compare -- draft.pdf final.pdf --name my-company --blackboard
@@ -57,7 +61,7 @@ We fixed the ranking rules, then ran them on four IPOs they had never seen. We c
 
 So it is a reading list, not a finished report. It also ranked Hotel Polo's SEBI penalty only 11th. The risk ranking caught it, at No. 2.
 
-An AI assistant judged those passages by searching the draft. No second person has checked them. The risk ranking code was changed after we looked at these IPOs, so its results are findings, not an accuracy test.
+An AI assistant judged those passages by searching the draft. No second person has checked them. The risk ranking code was changed after we looked at these IPOs, so its results are findings, not an accuracy test. Irys later ranked the same 70 risks separately and [agreed on 69](data/irys-test.md). On the other, Irys was right and our program was wrong.
 
 ## How the quote check works
 
@@ -83,4 +87,4 @@ Found a mistake? Write to whatthefreakiness@gmail.com.
 
 ## Licence
 
-Code: MIT. The Anek font is under the SIL Open Font License (`src/fonts/OFL.txt`). The prospectuses belong to their publishers. This repo links to them and does not include them.
+Code: MIT. The Anek font is under the SIL Open Font License (`src/fonts/OFL.txt`). pdf.js is under the Apache License 2.0 (`src/compare/vendor/LICENSE.txt`). The prospectuses belong to their publishers. This repo links to them and does not include them.

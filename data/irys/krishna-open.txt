@@ -1,0 +1,38 @@
+The biggest changes in Krishna Buildspace’s final risk chapter concern cash, debt, and who ultimately funds its projects. The order book grew, but the final chapter also shows higher borrowings, continued operating cash outflows, and substantial exposure to public-sector projects routed through private clients.
+
+I ranked the changes by their likely importance to an ordinary investor. Page numbers follow the PDF page labels in the attachments. For a new standalone risk, I give the closest draft discussion and identify it as such.
+
+Rank	What changed and why it matters	DRHP PDF page → RHP PDF page	Final wording
+1	Cash fell much more sharply. Cash and cash equivalents fell ₹82.25 million in the six months to September 2026, versus ₹8.39 million in the prior-year half. Operating cash burn eased from ₹101.55 million to ₹85.74 million, but investing turned into an outflow and financing brought in less cash.	73 → 37	“Net increase / (decrease) in cash and cash equivalents (82.25) 82.43 6.61 (12.55)” [1]2
+2	Borrowings more than doubled. They rose from ₹679.79 million at September 30, 2025 to ₹1,540.96 million at October 31, 2026. That increases the amount the company must service or refinance while operations are consuming cash.	75 → 79	“As on October 31, 2026, our borrowings were ₹ 1,540.96 million.” [3]4
+3	The fall in direct public-sector revenue overstates the shift away from public-sector projects. Direct revenue from public sector undertakings (PSUs) fell from 78.74% to 23.95% of revenue in the respective September half-years. The final also identifies ₹703.60 million of PSU work booked through private clients. Together, direct PSU revenue and the identified subcontracting represented about 68.5% of the latest half-year revenue.	51 → 35–36, quote on 36	“However, 58.58% of the revenue from operations derived from private sector clients for the six months period ended September 30, 2026, amounting to approximately ₹703.60 million, was attributable to subcontracting arrangements in respect of projects ultimately awarded by PSUs.” [5]6
+4	The ten largest customers accounted for almost all recent revenue. Their share rose from 93.54% to 99.33% across the comparable half-years. Losing a major customer or seeing it cut orders could have an outsized effect.	56 → 60	“We are dependent on our top ten customers who contribute to 99.33%, 87.97%, 92.87%, and 92.16% of our revenue from operations in the six months period ended September 30, 2026 and Fiscals 2026, 2025, and 2024, respectively” [7]8
+5	Unpaid customer bills grew, even as the overdue percentage improved. September receivables rose from ₹543.84 million to ₹726.94 million. The share more than six months past due fell from 27.93% to 21.29%, while the overdue balance itself edged up from ₹151.90 million to ₹154.80 million.	52 → 55–56, quote on 56	“out of which ₹ 154.80 million, ₹ 139.87 million, ₹58.88 million, and ₹148.62 million, aggregating to 21.29%, 18.57%, 8.92%, and 32.21%, respectively, of our total trade receivables (excluding expected credit loss allowance) had been outstanding for a period exceeding six months from their respective due dates of payments.” [9]10
+6	The order book grew about 34%. It went from ₹5,241.74 million in December 2025 to ₹7,038.32 million in October 2026. That gives the company more work to draw on, subject to execution, collection, and profitability.	54 → 59	“As on October 31, 2026, our Order Book was ₹ 7,038.32 million.” [11]12
+7	Uttar Pradesh overtook Gujarat as the biggest disclosed revenue concentration in the latest half-year. The draft emphasized Gujarat, which accounted for 40.74% of the prior-year half. Uttar Pradesh and Gujarat together accounted for 78.18% of the latest half, leaving revenue sensitive to developments in both states.	57 → 62	“Our operations are geographically concentrated in the State of Uttar Pradesh and the State of Gujarat which contributed to 41.81% and 36.37%, respectively, of our revenue from operations for the six months period ended September 30, 2026, and 18.90% and 42.05%, respectively, in Fiscal 2026.” [13]14
+8	The audit disclosure identifies a subsidiary-level accounting control gap. The final names Yimby Treat Private Limited in its fiscal-year audit extracts and says its accounting software lacked an audit trail, which records edits to the books.	69–70 → 40–41	“Based on our examination which included test checks, the company has used an accounting software for maintaining its books of accounts which does not have a feature of recording audit trail (edit log) facility.” [15]16
+9	The final singles out a subsidiary’s loss and subsequent return to profit. The draft discussed subsidiary performance generally. The final adds a standalone risk for Netel Krishna Eco Projects LLP, which lost ₹5.94 million in fiscal 2025, earned ₹1.71 million in fiscal 2026, and earned ₹2.18 million in the latest half-year.	73, closest discussion → 78	“Our Subsidiary, Netel Krishna Eco Projects LLP, has incurred losses during its initial years of operations, and while it has been profitable in the recent financial periods, there can be no assurance that it will sustain such profitability.” [17]18
+10	Dependence on equipment manufacturers gets its own risk factor. The draft discussed original manufacturers in the context of repairs. The final also flags dependence on them for critical machinery, single-source parts, and technical services. Delays or price increases can affect project delivery and margins.	68, closest discussion → 77	“We rely on certain third-party Original Equipment Manufacturers (“OEMs”) for the supply of critical machinery, single-source parts, components and technical services required for execution of our projects.” [19]20
+
+References
+
+[1] krishna-final-risks.txt, Risk Factor 4
+[2] krishna-draft-risks.txt, Risk Factor 26
+[3] krishna-final-risks.txt, Risk Factor 46
+[4] krishna-draft-risks.txt, Risk Factor 31
+[5] krishna-final-risks.txt, Risk Factor 2
+[6] krishna-draft-risks.txt, Risk Factor 2
+[7] krishna-final-risks.txt, Risk Factor 25
+[8] krishna-draft-risks.txt, Risk Factor 7
+[9] krishna-final-risks.txt, Risk Factor 22
+[10] krishna-draft-risks.txt, Risk Factor 3
+[11] krishna-final-risks.txt, Risk Factor 24
+[12] krishna-draft-risks.txt, Risk Factor 5
+[13] krishna-final-risks.txt, Risk Factor 26
+[14] krishna-draft-risks.txt, Risk Factor 8
+[15] krishna-final-risks.txt, Risk Factor 7
+[16] krishna-draft-risks.txt, Risk Factor 21
+[17] krishna-final-risks.txt, Risk Factor 44
+[18] krishna-draft-risks.txt, Risk Factor 27
+[19] krishna-final-risks.txt, Risk Factor 42
+[20] krishna-draft-risks.txt, Risk Factor 19

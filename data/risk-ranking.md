@@ -15,7 +15,7 @@ A risk counts if it was new to the list or had climbed 10 places or more. **All 
 | Transline Technologies | Our inability to fully pass on escalation in costs to customers and manage unbilled revenue may impact our business,… | 8 (p. 30) | 18 (p. 47) |
 | Transline Technologies | We have experienced negative cash flows generated from operating activities in Fiscal 2026, Fiscal 2025 and Fiscal 2024. | 9 (p. 30) | 21 (p. 49) |
 | Transline Technologies | We may experience software defects, integration failures or operational errors, which could disrupt our services,… | 10 (p. 31) | 26 (p. 52) |
-| Hotel Polo Towers | Our Company, certain of our Promoters and a member of our Promoter Group have, in the past, received notices and/or… | 1 (p. 24) | not on the list |
+| Hotel Polo Towers | Our Company, certain of our Promoters and a member of our Promoter Group have, in the past, received notices and/or… | 1 (p. 24) | one sentence inside No. 27 (p. 55) |
 | Hotel Polo Towers | The Securities and Exchange Board of India has, in the past, passed an adjudication order against our Company imposing… | 2 (p. 26) | not on the list |
 | Krishna Buildspace | We have experienced negative net cash flow from operating and investing activities in the past years and may continue… | 4 (p. 37) | 26 (p. 72) |
 | Krishna Buildspace | We have not yet placed orders in relation to the capital expenditure to be incurred which we intend to fund through our… | 5 (p. 37) | 52 (p. 88) |
@@ -33,6 +33,7 @@ A risk counts if it was new to the list or had climbed 10 places or more. **All 
 - Seven IPOs is a small sample. We picked the three open for bidding on 28 December 2026, then the next four in SEBI's recent list whose draft and final were both public and downloadable.
 - We do not know why any risk moved. The company, its lawyers, its bankers or the regulator may have asked for it.
 - A higher rank is not evidence of wrongdoing.
+- Hotel Polo's No. 1 had no heading of its own in the draft. One general sentence inside No. 27 said the agencies had asked for information, without naming the case. We first missed that sentence. Irys pointed it out.
 - The software also flagged APPL's No. 1 risk as new. It is a reworded version of the draft's No. 1, so it is left out.
 - Shriram's No. 5 only says how the offer is structured. It counts under the rule, but it is not a business risk.
 
